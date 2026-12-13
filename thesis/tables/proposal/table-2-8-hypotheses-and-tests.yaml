@@ -1,0 +1,23 @@
+columns:
+- name: Hipotesis
+  width: 1100
+  center: true
+- name: Indikator
+  width: 1600
+- name: Cara pengujian
+  width: 3703
+- name: Kriteria diterima
+  width: 2100
+rows:
+- Hipotesis: H1 (RM 1)
+  Indikator: Keterlacakan baris
+  Cara pengujian: Jumlah baris setiap file sumber dan respons API dihitung, lalu dicocokkan dengan jumlah baris di *layer raw*, baris yang dimuat ke *layer staging*, dan baris yang ditolak saat penguraian.
+  Kriteria diterima: Untuk setiap sumber, jumlah baris sumber = dimuat + ditolak, dan setiap penolakan punya alasan
+- Hipotesis: H2 (RM 2)
+  Indikator: Kelengkapan, validitas, keunikan, konsistensi zona waktu
+  Cara pengujian: '*Assertions* Dataform yang sama dijalankan pada *layer staging* dan *mart*, lalu jumlah baris yang melanggar setiap aturan dicatat per sumber.'
+  Kriteria diterima: Tidak ada baris yang melanggar di *mart*; baris bermasalah di *mart* lebih sedikit daripada di *staging*
+- Hipotesis: H3 (RM 3)
+  Indikator: Fungsionalitas, penerimaan pengguna
+  Cara pengujian: Kasus uji *black-box* (*equivalence partitioning*); dua *cloud engineer* menjalankan skenario UAT dan menyatakan setiap skenario diterima atau tidak.
+  Kriteria diterima: Seluruh kasus uji lulus; seluruh skenario diterima kedua pengguna uji

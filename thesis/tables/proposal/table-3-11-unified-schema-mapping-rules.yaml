@@ -1,0 +1,33 @@
+columns:
+- name: Sumber
+  width: 1300
+- name: event_ts_utc
+  width: 1900
+- name: severity_norm
+  width: 1800
+- name: error_code
+  width: 1700
+- name: error_category
+  width: 1803
+font_size: 8.5
+rows:
+- Sumber: S1 Apache
+  event_ts_utc: Kolom Time; zona waktu diasumsikan dan dicatat sebagai aturan
+  severity_norm: error → ERROR; notice → INFO
+  error_code: EventId templat
+  error_category: server_error
+- Sumber: S1 OpenSSH
+  event_ts_utc: Gabungan bulan, tanggal, jam ditambah tahun asumsi
+  severity_norm: '*Failed password*, *Invalid user* → WARN; lainnya → INFO'
+  error_code: EventId templat
+  error_category: auth_failure
+- Sumber: S2 Zanbil
+  event_ts_utc: Waktu lokal +0330 dikonversi ke UTC
+  severity_norm: 5xx → ERROR; 4xx → WARN; lainnya → INFO
+  error_code: Kode status HTTP
+  error_category: 4xx_client atau 5xx_server
+- Sumber: S3 GitHub Status
+  event_ts_utc: created_at dikonversi ke UTC
+  severity_norm: critical → CRITICAL; major → ERROR; minor → WARN; none → INFO
+  error_code: '*Impact* insiden'
+  error_category: service_incident

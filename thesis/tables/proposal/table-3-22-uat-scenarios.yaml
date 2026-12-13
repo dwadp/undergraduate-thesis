@@ -1,0 +1,32 @@
+columns:
+- name: Kode
+  width: 1000
+  center: true
+- name: Fitur yang Diuji
+  width: 1700
+- name: Skenario
+  width: 2900
+- name: Hasil yang Diharapkan
+  width: 2903
+font_size: 8.5
+rows:
+- Kode: UAT-01
+  Fitur yang Diuji: Ringkasan dan tren (UC-01)
+  Skenario: Menuliskan sumber, tanggal, dan jumlah *error* tertinggi yang ditunjukkan grafik tren
+  Hasil yang Diharapkan: Sumber, tanggal, dan jumlah yang ditulis sama dengan hasil kueri BigQuery
+- Kode: UAT-02
+  Fitur yang Diuji: Filter (UC-02)
+  Skenario: Memfilter *error* HTTP 5xx pada 22–26 Januari 2019, lalu menuliskan angka pada kartu HTTP 5xx
+  Hasil yang Diharapkan: Angka pada kartu sama dengan hasil kueri untuk filter yang sama, dan tabel rincian hanya berisi kode 5xx
+- Kode: UAT-03
+  Fitur yang Diuji: Rincian *error* (UC-03)
+  Skenario: Membuka rincian titik grafik tertinggi, lalu menuliskan jumlah entri dan isi kolom waktu serta IP pada satu entri
+  Hasil yang Diharapkan: Jumlah entri sama dengan hasil kueri; waktu dalam UTC; kolom IP berisi *hash*, bukan alamat IP
+- Kode: UAT-04
+  Fitur yang Diuji: Panel kualitas data (UC-04)
+  Skenario: Memilih satu sumber, lalu menuliskan jumlah baris bermasalah setiap aturan pada *staging* dan *mart*
+  Hasil yang Diharapkan: Angka yang ditulis sama dengan isi quality_result untuk sumber tersebut
+- Kode: UAT-05
+  Fitur yang Diuji: Rekonsiliasi baris (KF-07)
+  Skenario: Menuliskan jumlah baris sumber, masuk *raw*, dimuat, dan ditolak untuk setiap sumber
+  Hasil yang Diharapkan: Angka yang ditulis sama dengan isi load_audit, dan dimuat ditambah ditolak sama dengan baris *raw*

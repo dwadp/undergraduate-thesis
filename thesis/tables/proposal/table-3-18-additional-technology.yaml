@@ -1,0 +1,29 @@
+columns:
+- name: Teknologi
+  width: 2200
+- name: Fungsi
+  width: 3303
+- name: Kebutuhan Terkait
+  width: 3000
+rows:
+- Teknologi: Dataform *assertions*
+  Fungsi: Uji kualitas data otomatis (nilai wajib, keunikan, nilai yang diizinkan) pada setiap eksekusi
+  Kebutuhan Terkait: KF-05, KNF-02
+- Teknologi: BigQuery *load job* dengan kolom bertipe teks
+  Fungsi: Memuat file apa adanya tanpa menolak baris; penguraian dilakukan di Dataform
+  Kebutuhan Terkait: KF-01, KNF-01
+- Teknologi: Cloud Scheduler dan Cloud Run Job (Python)
+  Fungsi: Mengambil JSON GitHub Status setiap hari tanpa server
+  Kebutuhan Terkait: KF-02
+- Teknologi: Ekspresi reguler (REGEXP_EXTRACT)
+  Fungsi: Memisahkan kolom log akses Nginx dan log teks
+  Kebutuhan Terkait: KF-03
+- Teknologi: '*Hashing* SHA-256'
+  Fungsi: Menyamarkan alamat IP [@aghili2025protecting]
+  Kebutuhan Terkait: KF-04, KNF-03
+- Teknologi: Partisi dan *clustering* tabel BigQuery
+  Fungsi: Membatasi data yang dipindai kueri
+  Kebutuhan Terkait: KNF-05
+- Teknologi: Git dan GitHub
+  Fungsi: Kontrol versi kode SQLX dan skrip pengambil API
+  Kebutuhan Terkait: KNF-06

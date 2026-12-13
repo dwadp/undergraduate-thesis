@@ -1,0 +1,47 @@
+columns:
+- name: Nama *Action*
+  width: 2700
+- name: '*Layer*'
+  width: 1100
+- name: Jenis
+  width: 1300
+- name: Fungsi
+  width: 3403
+font_size: 8.5
+rows:
+- Nama *Action*: «stg_apache»
+  '*Layer*': staging
+  Jenis: «view»
+  Fungsi: Memisahkan kolom dan memberi tipe data S1 Apache
+- Nama *Action*: «stg_openssh»
+  '*Layer*': staging
+  Jenis: «view»
+  Fungsi: Menggabungkan bulan, tanggal, jam dan tahun asumsi S1 OpenSSH
+- Nama *Action*: «stg_zanbil»
+  '*Layer*': staging
+  Jenis: «view»
+  Fungsi: Mengurai baris log akses dengan ekspresi reguler
+- Nama *Action*: «stg_github_incident»
+  '*Layer*': staging
+  Jenis: «view»
+  Fungsi: Meratakan JSON insiden
+- Nama *Action*: rejected_row
+  '*Layer*': staging
+  Jenis: «table»
+  Fungsi: Baris yang gagal diurai beserta alasannya
+- Nama *Action*: dim_source, dim_date, dim_severity, dim_category
+  '*Layer*': mart
+  Jenis: «table»
+  Fungsi: Tabel dimensi sesuai Gambar 3.6
+- Nama *Action*: fact_error_event
+  '*Layer*': mart
+  Jenis: «incremental»
+  Fungsi: Tabel fakta berisi entri WARN, ERROR, dan CRITICAL
+- Nama *Action*: quality_result
+  '*Layer*': mart
+  Jenis: «table»
+  Fungsi: Jumlah baris diperiksa dan melanggar setiap *assertion*, per *layer* dan sumber
+- Nama *Action*: «assert_*»
+  '*Layer*': staging, mart
+  Jenis: assertion
+  Fungsi: Aturan pada Tabel 3.21

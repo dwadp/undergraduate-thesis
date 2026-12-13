@@ -1,0 +1,24 @@
+columns:
+- name: Tahap
+  width: 1500
+- name: Bentuk Data
+  width: 4203
+- name: Bukti
+  width: 2800
+font_size: 8.5
+rows:
+- Tahap: Sumber
+  Bentuk Data: «satu baris asli log akses Zanbil dengan kode status 5xx dan waktu +0330»
+  Bukti: File di Cloud Storage (Gambar 4.1)
+- Tahap: '*Raw*'
+  Bentuk Data: «baris yang sama tersimpan utuh di satu kolom teks»
+  Bukti: «hasil kueri tabel raw»
+- Tahap: '*Staging*'
+  Bentuk Data: '«kolom terurai: waktu +0330, metode, URL, kode status, alamat IP asli»'
+  Bukti: «hasil kueri stg_zanbil»
+- Tahap: '*Mart*'
+  Bentuk Data: «event_ts_utc 3 jam 30 menit lebih awal, severity_norm ERROR, kategori HTTP 5xx, client_hash»
+  Bukti: «hasil kueri fact_error_event»
+- Tahap: Dasbor
+  Bentuk Data: «entri muncul pada tabel rincian setelah difilter sumber S2 dan kode 5xx»
+  Bukti: Gambar 4.9

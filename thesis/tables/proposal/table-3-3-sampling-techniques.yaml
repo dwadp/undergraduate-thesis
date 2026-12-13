@@ -1,0 +1,23 @@
+columns:
+- name: Aspek
+  width: 1900
+- name: '*Purposive Sampling* (dipilih)'
+  width: 3302
+- name: '*Simple Random Sampling* (alternatif)'
+  width: 3301
+rows:
+- Aspek: Dasar pemilihan
+  '*Purposive Sampling* (dipilih)': Kriteria pengalaman *cloud* dan pembacaan log *error*
+  '*Simple Random Sampling* (alternatif)': Undian acak dari daftar seluruh anggota populasi
+- Aspek: Kebutuhan kerangka sampel
+  '*Purposive Sampling* (dipilih)': Cukup daftar *engineer* yang memenuhi kriteria
+  '*Simple Random Sampling* (alternatif)': Membutuhkan daftar populasi yang lengkap
+- Aspek: Kesesuaian dengan populasi kecil
+  '*Purposive Sampling* (dipilih)': Sesuai; setiap pengguna uji relevan dengan pengguna sasaran
+  '*Simple Random Sampling* (alternatif)': Kurang sesuai; sampel acak kecil tidak menjamin keterwakilan
+- Aspek: Kualitas data
+  '*Purposive Sampling* (dipilih)': Tinggi; pengguna uji memahami isi dasbor
+  '*Simple Random Sampling* (alternatif)': Berisiko rendah jika terpilih pengguna tanpa pengalaman membaca log
+- Aspek: Kelemahan
+  '*Purposive Sampling* (dipilih)': Hasil tidak dapat digeneralisasi ke semua organisasi
+  '*Simple Random Sampling* (alternatif)': Lebih objektif secara statistik, tetapi tidak praktis pada konteks ini

@@ -1,0 +1,81 @@
+columns:
+- name: Kode
+  width: 800
+  center: true
+- name: KF
+  width: 900
+  center: true
+- name: Kelas
+  width: 1100
+  center: true
+- name: Masukan/Kondisi
+  width: 2800
+- name: Hasil yang Diharapkan
+  width: 2903
+font_size: 8.5
+rows:
+- Kode: BB-01
+  KF: KF-01
+  Kelas: Valid
+  Masukan/Kondisi: File CSV S1 sesuai skema
+  Hasil yang Diharapkan: Seluruh baris masuk ke *layer raw*; load_audit mencatat jumlahnya
+- Kode: BB-02
+  KF: KF-01
+  Kelas: Tidak valid
+  Masukan/Kondisi: File S2 berisi baris rusak atau terpotong
+  Hasil yang Diharapkan: Baris rusak tetap masuk *raw*, lalu ditolak saat diurai dan tercatat di rejected_row beserta alasannya; baris lain tetap dimuat
+- Kode: BB-03
+  KF: KF-02
+  Kelas: Valid
+  Masukan/Kondisi: API GitHub Status tersedia
+  Hasil yang Diharapkan: File JSON harian tersimpan dan dimuat ke *layer raw*
+- Kode: BB-04
+  KF: KF-02
+  Kelas: Tidak valid
+  Masukan/Kondisi: API tidak dapat dihubungi
+  Hasil yang Diharapkan: Job mencoba ulang lalu mencatat status gagal tanpa data ganda
+- Kode: BB-05
+  KF: KF-03
+  Kelas: Valid
+  Masukan/Kondisi: Waktu S2 dengan zona +0330
+  Hasil yang Diharapkan: event_ts_utc bernilai 3 jam 30 menit lebih awal
+- Kode: BB-06
+  KF: KF-03
+  Kelas: Tidak valid
+  Masukan/Kondisi: Kode status atau *impact* di luar daftar yang diizinkan
+  Hasil yang Diharapkan: Baris ditandai tidak valid oleh *assertion* dan tidak masuk *mart*
+- Kode: BB-07
+  KF: KF-04
+  Kelas: Valid
+  Masukan/Kondisi: Insiden S3 yang sama terambil pada dua hari
+  Hasil yang Diharapkan: Hanya satu baris tersimpan di *mart*
+- Kode: BB-08
+  KF: KF-04
+  Kelas: Valid
+  Masukan/Kondisi: Entri log memuat alamat IP
+  Hasil yang Diharapkan: Nilai tersimpan sebagai *hash* di client_hash
+- Kode: BB-09
+  KF: KF-05
+  Kelas: Valid
+  Masukan/Kondisi: Workflow Dataform dijalankan
+  Hasil yang Diharapkan: quality_result berisi jumlah baris yang melanggar setiap aturan untuk *staging* dan *mart*
+- Kode: BB-10
+  KF: KF-06
+  Kelas: Valid
+  Masukan/Kondisi: Filter sumber dan rentang waktu yang berisi data
+  Hasil yang Diharapkan: Kartu, grafik, dan tabel menampilkan data sesuai filter
+- Kode: BB-11
+  KF: KF-06
+  Kelas: Tidak valid
+  Masukan/Kondisi: Rentang waktu tanpa data
+  Hasil yang Diharapkan: Dasbor menampilkan keterangan tidak ada data tanpa galat
+- Kode: BB-12
+  KF: KF-07
+  Kelas: Valid
+  Masukan/Kondisi: Membuka panel kualitas data
+  Hasil yang Diharapkan: Jumlah baris bermasalah *staging* dan *mart* tampil sesuai quality_result
+- Kode: BB-13
+  KF: KNF-03
+  Kelas: Tidak valid
+  Masukan/Kondisi: Akun tanpa izin membuka dasbor atau *dataset*
+  Hasil yang Diharapkan: Akses ditolak

@@ -1,0 +1,43 @@
+# Maps workspace figure IDs to the labels used in the documents and in published file names.
+#
+# Workspace files are named <id>.drawio / <id>.png. When figures are published,
+# each file is renamed to "<label> (Bab <chapter> <revision>)", the naming used
+# in the Kuliah folder, for example "Gambar 3.4 Arsitektur Sistem (Bab III Revisi 1).png".
+# A new proposal revision only changes `revision` here.
+
+revision: Revisi 1
+
+figures:
+  thinking-framework: {chapter: II, label: Gambar 2.1 Kerangka Berpikir}
+  research-stages: {chapter: III, label: Gambar 3.1 Tahapan Penelitian}
+  manual-error-analysis-flowchart: {chapter: III, label: Gambar 3.2 Flowchart Proses Analisis Error Manual}
+  waterfall-stages: {chapter: III, label: Gambar 3.3 Tahapan Metode Waterfall}
+  system-architecture: {chapter: III, label: Gambar 3.4 Arsitektur Sistem}
+  use-case-diagram: {chapter: III, label: Gambar 3.5 Use Case Diagram}
+  data-mart-erd: {chapter: III, label: Gambar 3.6 Entity Relationship Diagram Data Mart}
+  dashboard-mockup: {chapter: III, label: Gambar 3.7 Rancangan Antarmuka Dasbor}
+
+# Symbol images for the notation tables in Chapter II. The label is also stored
+# inside the .docx as the image name.
+symbols:
+  flowchart-terminal: {chapter: II, label: Simbol Flowchart - Terminal}
+  flowchart-input-output: {chapter: II, label: Simbol Flowchart - Input Output}
+  flowchart-process: {chapter: II, label: Simbol Flowchart - Proses}
+  flowchart-decision: {chapter: II, label: Simbol Flowchart - Keputusan}
+  flowchart-document: {chapter: II, label: Simbol Flowchart - Dokumen}
+  flowchart-flow-line: {chapter: II, label: Simbol Flowchart - Garis Alir}
+  architecture-component: {chapter: II, label: Simbol Arsitektur - Komponen}
+  architecture-data-store: {chapter: II, label: Simbol Arsitektur - Penyimpanan Data}
+  architecture-service-group: {chapter: II, label: Simbol Arsitektur - Kelompok Layanan}
+  architecture-user: {chapter: II, label: Simbol Arsitektur - Pengguna}
+  architecture-data-flow: {chapter: II, label: Simbol Arsitektur - Aliran Data}
+  use-case-actor: {chapter: II, label: Simbol Use Case - Aktor}
+  use-case-use-case: {chapter: II, label: Simbol Use Case - Use Case}
+  use-case-association: {chapter: II, label: Simbol Use Case - Asosiasi}
+  use-case-extend: {chapter: II, label: Simbol Use Case - Extend}
+  use-case-system-boundary: {chapter: II, label: Simbol Use Case - Batas Sistem}
+  erd-entity: {chapter: II, label: Simbol ERD - Entitas}
+  erd-primary-key: {chapter: II, label: Simbol ERD - Primary Key}
+  erd-foreign-key: {chapter: II, label: Simbol ERD - Foreign Key}
+  erd-attribute: {chapter: II, label: Simbol ERD - Atribut}
+  erd-one-to-many: {chapter: II, label: Simbol ERD - Relasi 1 ke N}

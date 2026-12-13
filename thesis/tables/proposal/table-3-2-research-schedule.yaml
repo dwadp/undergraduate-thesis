@@ -1,0 +1,73 @@
+columns:
+- name: 'No'
+  width: 500
+  center: true
+- name: Kegiatan
+  width: 3803
+- name: Jan
+  width: 700
+  center: true
+- name: Feb
+  width: 700
+  center: true
+- name: Mar
+  width: 700
+  center: true
+- name: Apr
+  width: 700
+  center: true
+- name: Mei
+  width: 700
+  center: true
+- name: Jun
+  width: 700
+  center: true
+rows:
+- 'No': '1'
+  Kegiatan: Studi literatur, penelusuran sumber data, dan profil data sumber
+  Jan: ■
+  Feb: ''
+  Mar: ''
+  Apr: ''
+  Mei: ''
+  Jun: ''
+- 'No': '2'
+  Kegiatan: Analisis kebutuhan dan perancangan sistem
+  Jan: ■
+  Feb: ■
+  Mar: ''
+  Apr: ''
+  Mei: ''
+  Jun: ''
+- 'No': '3'
+  Kegiatan: Implementasi pemuatan, transformasi, dan dasbor
+  Jan: ''
+  Feb: ■
+  Mar: ■
+  Apr: ''
+  Mei: ''
+  Jun: ''
+- 'No': '4'
+  Kegiatan: Pengambilan data GitHub Status harian (dua minggu)
+  Jan: ''
+  Feb: ■
+  Mar: ''
+  Apr: ''
+  Mei: ''
+  Jun: ''
+- 'No': '5'
+  Kegiatan: Pengujian (rekonsiliasi, kualitas data, *black-box*, UAT)
+  Jan: ''
+  Feb: ''
+  Mar: ''
+  Apr: ■
+  Mei: ■
+  Jun: ''
+- 'No': '6'
+  Kegiatan: Analisis hasil dan penyusunan laporan
+  Jan: ''
+  Feb: ''
+  Mar: ''
+  Apr: ''
+  Mei: ■
+  Jun: ■

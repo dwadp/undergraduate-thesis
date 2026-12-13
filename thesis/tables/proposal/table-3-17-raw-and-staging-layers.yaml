@@ -1,0 +1,32 @@
+columns:
+- name: '*Layer*'
+  width: 1100
+- name: Tabel
+  width: 2100
+- name: Kolom Utama
+  width: 5303
+rows:
+- '*Layer*': '*Raw*'
+  Tabel: raw_apache
+  Kolom Utama: Kolom CSV Loghub apa adanya (LineId, Time, Level, Content, EventId, EventTemplate), semua bertipe teks, ditambah file_name dan loaded_at
+- '*Layer*': '*Raw*'
+  Tabel: raw_openssh
+  Kolom Utama: Kolom CSV Loghub apa adanya (LineId, Date, Day, Time, Component, Pid, Content, EventId, EventTemplate), semua bertipe teks, ditambah file_name dan loaded_at
+- '*Layer*': '*Raw*'
+  Tabel: raw_zanbil
+  Kolom Utama: file_name, line_number, raw_text, loaded_at
+- '*Layer*': '*Raw*'
+  Tabel: raw_github_incident
+  Kolom Utama: file_name, fetched_at, raw_json
+- '*Layer*': '*Staging*'
+  Tabel: stg_apache, stg_openssh
+  Kolom Utama: Kolom yang sudah bertipe (waktu sebagai TIMESTAMP, level, komponen, EventId, pesan) ditambah file_name dan line_number
+- '*Layer*': '*Staging*'
+  Tabel: stg_zanbil
+  Kolom Utama: client_ip, waktu lokal, metode, URL, kode status, ukuran respons, *user agent*, ditambah file_name dan line_number
+- '*Layer*': '*Staging*'
+  Tabel: stg_github_incident
+  Kolom Utama: incident_id, name, impact, status, created_at, resolved_at, ditambah file_name
+- '*Layer*': '*Staging*'
+  Tabel: rejected_row
+  Kolom Utama: source, file_name, line_number, raw_text, reject_reason

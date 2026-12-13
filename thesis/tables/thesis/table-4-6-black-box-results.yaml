@@ -1,0 +1,95 @@
+columns:
+- name: Kode
+  width: 750
+  center: true
+- name: Fitur yang Diuji
+  width: 1350
+- name: Skenario (Masukan)
+  width: 2050
+- name: Hasil yang Diharapkan (Keluaran)
+  width: 2000
+- name: Hasil Aktual
+  width: 1600
+- name: Status
+  width: 753
+  center: true
+font_size: 8
+rows:
+- Kode: BB-01
+  Fitur yang Diuji: Pemuatan file (KF-01)
+  Skenario (Masukan): Memuat file CSV S1 yang sesuai skema
+  Hasil yang Diharapkan (Keluaran): Seluruh baris masuk *raw*; load_audit mencatat jumlahnya
+  Hasil Aktual: «ISI»
+  Status: «ISI»
+- Kode: BB-02
+  Fitur yang Diuji: Pemuatan file (KF-01)
+  Skenario (Masukan): Memuat file S2 berisi baris rusak atau terpotong
+  Hasil yang Diharapkan (Keluaran): Baris rusak ditolak saat diurai dan tercatat di rejected_row; baris lain tetap dimuat
+  Hasil Aktual: «ISI»
+  Status: «ISI»
+- Kode: BB-03
+  Fitur yang Diuji: Pengambilan API (KF-02)
+  Skenario (Masukan): Menjalankan job saat API tersedia
+  Hasil yang Diharapkan (Keluaran): File JSON harian tersimpan dan dimuat
+  Hasil Aktual: «ISI»
+  Status: «ISI»
+- Kode: BB-04
+  Fitur yang Diuji: Pengambilan API (KF-02)
+  Skenario (Masukan): Menjalankan job saat API tidak dapat dihubungi
+  Hasil yang Diharapkan (Keluaran): Job mencoba ulang lalu mencatat gagal tanpa data ganda
+  Hasil Aktual: «ISI»
+  Status: «ISI»
+- Kode: BB-05
+  Fitur yang Diuji: Transformasi (KF-03)
+  Skenario (Masukan): Mengubah waktu S2 berzona +0330
+  Hasil yang Diharapkan (Keluaran): event_ts_utc 3 jam 30 menit lebih awal
+  Hasil Aktual: «ISI»
+  Status: «ISI»
+- Kode: BB-06
+  Fitur yang Diuji: Transformasi (KF-03)
+  Skenario (Masukan): Memproses kode status atau *impact* di luar daftar
+  Hasil yang Diharapkan (Keluaran): Baris ditandai tidak valid dan tidak masuk *mart*
+  Hasil Aktual: «ISI»
+  Status: «ISI»
+- Kode: BB-07
+  Fitur yang Diuji: Pembersihan (KF-04)
+  Skenario (Masukan): Insiden S3 yang sama terambil pada dua hari
+  Hasil yang Diharapkan (Keluaran): Hanya satu baris di *mart*
+  Hasil Aktual: «ISI»
+  Status: «ISI»
+- Kode: BB-08
+  Fitur yang Diuji: Penyamaran (KF-04)
+  Skenario (Masukan): Memproses entri yang memuat alamat IP
+  Hasil yang Diharapkan (Keluaran): Tersimpan sebagai *hash* di client_hash
+  Hasil Aktual: «ISI»
+  Status: «ISI»
+- Kode: BB-09
+  Fitur yang Diuji: Kualitas data (KF-05)
+  Skenario (Masukan): Menjalankan *workflow* Dataform
+  Hasil yang Diharapkan (Keluaran): quality_result berisi jumlah baris bermasalah *staging* dan *mart*
+  Hasil Aktual: «ISI»
+  Status: «ISI»
+- Kode: BB-10
+  Fitur yang Diuji: Dasbor (KF-06)
+  Skenario (Masukan): Memilih sumber dan rentang waktu berisi data
+  Hasil yang Diharapkan (Keluaran): Kartu, grafik, dan tabel sesuai filter
+  Hasil Aktual: «ISI»
+  Status: «ISI»
+- Kode: BB-11
+  Fitur yang Diuji: Dasbor (KF-06)
+  Skenario (Masukan): Memilih rentang waktu tanpa data
+  Hasil yang Diharapkan (Keluaran): Keterangan tidak ada data tanpa galat
+  Hasil Aktual: «ISI»
+  Status: «ISI»
+- Kode: BB-12
+  Fitur yang Diuji: Dasbor (KF-07)
+  Skenario (Masukan): Membuka panel kualitas data
+  Hasil yang Diharapkan (Keluaran): Angka sesuai quality_result
+  Hasil Aktual: «ISI»
+  Status: «ISI»
+- Kode: BB-13
+  Fitur yang Diuji: Hak akses (KNF-03)
+  Skenario (Masukan): Akun tanpa izin membuka dasbor atau *dataset*
+  Hasil yang Diharapkan (Keluaran): Akses ditolak
+  Hasil Aktual: «ISI»
+  Status: «ISI»

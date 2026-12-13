@@ -1,0 +1,1775 @@
+{
+ "1": {
+  "citekey": "kosinska2023observability",
+  "id": "da3b7c31-a53c-34e0-ac5b-4df2e98a2ffb",
+  "itemData": {
+   "type": "article-journal",
+   "id": "da3b7c31-a53c-34e0-ac5b-4df2e98a2ffb",
+   "title": "Toward the Observability of Cloud-Native Applications: The Overview of the State-of-the-Art",
+   "author": [
+    {
+     "family": "Kosińska",
+     "given": "Joanna",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Baliś",
+     "given": "Bartosz",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Konieczny",
+     "given": "Marek",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Malawski",
+     "given": "Maciej",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Zieliński",
+     "given": "Sławomir",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    }
+   ],
+   "container-title": "IEEE Access",
+   "DOI": "10.1109/ACCESS.2023.3281860",
+   "ISSN": "21693536",
+   "issued": {
+    "date-parts": [
+     [
+      2023
+     ]
+    ]
+   },
+   "page": "73036-73052",
+   "volume": "11",
+   "container-title-short": ""
+  },
+  "bib": "J. Kosińska, B. Baliś, M. Konieczny, M. Malawski, and S. Zieliński, “Toward the Observability of Cloud-Native Applications: The Overview of the State-of-the-Art,” *IEEE Access*, vol. 11, pp. 73036–73052, 2023, doi: 10.1109/ACCESS.2023.3281860."
+ },
+ "2": {
+  "citekey": "faseeha2025observability",
+  "id": "724eada2-0a34-39ff-beae-ee4b4536d715",
+  "itemData": {
+   "type": "article-journal",
+   "id": "724eada2-0a34-39ff-beae-ee4b4536d715",
+   "title": "Observability in Microservices: An In-Depth Exploration of Frameworks, Challenges, and Deployment Paradigms",
+   "author": [
+    {
+     "family": "Faseeha",
+     "given": "Ummay",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Syed",
+     "given": "Hassan Jamil",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Samad",
+     "given": "Fahad",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Zehra",
+     "given": "Sehar",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Ahmed",
+     "given": "Hamza",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    }
+   ],
+   "container-title": "IEEE Access",
+   "DOI": "10.1109/ACCESS.2025.3562125",
+   "ISSN": "21693536",
+   "issued": {
+    "date-parts": [
+     [
+      2025
+     ]
+    ]
+   },
+   "page": "72011-72039",
+   "volume": "13",
+   "container-title-short": ""
+  },
+  "bib": "U. Faseeha, H. J. Syed, F. Samad, S. Zehra, and H. Ahmed, “Observability in Microservices: An In-Depth Exploration of Frameworks, Challenges, and Deployment Paradigms,” *IEEE Access*, vol. 13, pp. 72011–72039, 2025, doi: 10.1109/ACCESS.2025.3562125."
+ },
+ "3": {
+  "citekey": "he2022survey",
+  "id": "a4d639d3-83a0-3c85-8f8f-606fb3faac29",
+  "itemData": {
+   "type": "article-journal",
+   "id": "a4d639d3-83a0-3c85-8f8f-606fb3faac29",
+   "title": "A Survey on Automated Log Analysis for Reliability Engineering",
+   "author": [
+    {
+     "family": "He",
+     "given": "Shilin",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "He",
+     "given": "Pinjia",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Chen",
+     "given": "Zhuangbin",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Yang",
+     "given": "Tianyi",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Su",
+     "given": "Yuxin",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Lyu",
+     "given": "Michael R.",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    }
+   ],
+   "container-title": "ACM Computing Surveys",
+   "DOI": "10.1145/3460345",
+   "ISSN": "15577341",
+   "issued": {
+    "date-parts": [
+     [
+      2022
+     ]
+    ]
+   },
+   "page": "130",
+   "issue": "6",
+   "volume": "54",
+   "container-title-short": "ACM Comput. Surv."
+  },
+  "bib": "S. He, P. He, Z. Chen, T. Yang, Y. Su, and M. R. Lyu, “A Survey on Automated Log Analysis for Reliability Engineering,” *ACM Comput. Surv.*, vol. 54, no. 6, p. 130, 2022, doi: 10.1145/3460345."
+ },
+ "4": {
+  "citekey": "kratzke2022cloudnative",
+  "id": "66af8930-618f-3f34-bdcc-6ca0de7f9dc7",
+  "itemData": {
+   "type": "article-journal",
+   "id": "66af8930-618f-3f34-bdcc-6ca0de7f9dc7",
+   "title": "Cloud-Native Observability: The Many-Faceted Benefits of Structured and Unified Logging—A Multi-Case Study",
+   "author": [
+    {
+     "family": "Kratzke",
+     "given": "Nane",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    }
+   ],
+   "container-title": "Future Internet",
+   "DOI": "10.3390/fi14100274",
+   "ISSN": "19995903",
+   "issued": {
+    "date-parts": [
+     [
+      2022
+     ]
+    ]
+   },
+   "page": "274",
+   "issue": "10",
+   "volume": "14",
+   "container-title-short": "Future Internet"
+  },
+  "bib": "N. Kratzke, “Cloud-Native Observability: The Many-Faceted Benefits of Structured and Unified Logging—A Multi-Case Study,” *Future Internet*, vol. 14, no. 10, p. 274, 2022, doi: 10.3390/fi14100274."
+ },
+ "5": {
+  "citekey": "nambiar2022overview",
+  "id": "e4fad4a0-b81d-3fbb-93ad-2f4f5cd0efb7",
+  "itemData": {
+   "type": "article-journal",
+   "id": "e4fad4a0-b81d-3fbb-93ad-2f4f5cd0efb7",
+   "title": "An Overview of Data Warehouse and Data Lake in Modern Enterprise Data Management",
+   "author": [
+    {
+     "family": "Nambiar",
+     "given": "Athira",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Mundra",
+     "given": "Divyansh",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    }
+   ],
+   "container-title": "Big Data and Cognitive Computing",
+   "DOI": "10.3390/bdcc6040132",
+   "ISSN": "25042289",
+   "issued": {
+    "date-parts": [
+     [
+      2022
+     ]
+    ]
+   },
+   "page": "132",
+   "issue": "4",
+   "volume": "6",
+   "container-title-short": ""
+  },
+  "bib": "A. Nambiar and D. Mundra, “An Overview of Data Warehouse and Data Lake in Modern Enterprise Data Management,” *Big Data and Cognitive Computing*, vol. 6, no. 4, p. 132, 2022, doi: 10.3390/bdcc6040132."
+ },
+ "6": {
+  "citekey": "dinesh2024efficient",
+  "id": "26f19f7c-7126-31ab-ac36-2e49a7eee338",
+  "itemData": {
+   "type": "article-journal",
+   "id": "26f19f7c-7126-31ab-ac36-2e49a7eee338",
+   "title": "An efficient hybrid optimization of ETL process in data warehouse of cloud architecture",
+   "author": [
+    {
+     "family": "Dinesh",
+     "given": "Lina",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Devi",
+     "given": "K. Gayathri",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    }
+   ],
+   "container-title": "Journal of Cloud Computing",
+   "DOI": "10.1186/s13677-023-00571-y",
+   "ISSN": "2192113X",
+   "issued": {
+    "date-parts": [
+     [
+      2024
+     ]
+    ]
+   },
+   "page": "12",
+   "volume": "13",
+   "container-title-short": ""
+  },
+  "bib": "L. Dinesh and K. G. Devi, “An efficient hybrid optimization of ETL process in data warehouse of cloud architecture,” *Journal of Cloud Computing*, vol. 13, p. 12, 2024, doi: 10.1186/s13677-023-00571-y."
+ },
+ "7": {
+  "citekey": "berisha2022big",
+  "id": "72089153-b769-3bbd-bc7e-96ae7f642eb3",
+  "itemData": {
+   "type": "article-journal",
+   "id": "72089153-b769-3bbd-bc7e-96ae7f642eb3",
+   "title": "Big data analytics in Cloud computing: an overview",
+   "author": [
+    {
+     "family": "Berisha",
+     "given": "Blend",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Mëziu",
+     "given": "Endrit",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Shabani",
+     "given": "Isak",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    }
+   ],
+   "container-title": "Journal of Cloud Computing",
+   "DOI": "10.1186/s13677-022-00301-w",
+   "ISSN": "2192113X",
+   "issued": {
+    "date-parts": [
+     [
+      2022
+     ]
+    ]
+   },
+   "page": "24",
+   "volume": "11",
+   "container-title-short": ""
+  },
+  "bib": "B. Berisha, E. Mëziu, and I. Shabani, “Big data analytics in Cloud computing: an overview,” *Journal of Cloud Computing*, vol. 11, p. 24, 2022, doi: 10.1186/s13677-022-00301-w."
+ },
+ "8": {
+  "citekey": "ehrlinger2022survey",
+  "id": "d52ac772-1bab-3536-bae5-9a0afd4153e2",
+  "itemData": {
+   "type": "article-journal",
+   "id": "d52ac772-1bab-3536-bae5-9a0afd4153e2",
+   "title": "A Survey of Data Quality Measurement and Monitoring Tools",
+   "author": [
+    {
+     "family": "Ehrlinger",
+     "given": "Lisa",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Wöß",
+     "given": "Wolfram",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    }
+   ],
+   "container-title": "Frontiers in Big Data",
+   "DOI": "10.3389/fdata.2022.850611",
+   "ISSN": "2624909X",
+   "issued": {
+    "date-parts": [
+     [
+      2022
+     ]
+    ]
+   },
+   "page": "850611",
+   "volume": "5",
+   "container-title-short": "Front. Big Data"
+  },
+  "bib": "L. Ehrlinger and W. Wöß, “A Survey of Data Quality Measurement and Monitoring Tools,” *Front. Big Data*, vol. 5, p. 850611, 2022, doi: 10.3389/fdata.2022.850611."
+ },
+ "9": {
+  "citekey": "miller2024framework",
+  "id": "2bc17169-85f8-304b-9aeb-d050aa5982e9",
+  "itemData": {
+   "type": "article-journal",
+   "id": "2bc17169-85f8-304b-9aeb-d050aa5982e9",
+   "title": "A Framework for Current and New Data Quality Dimensions: An Overview",
+   "author": [
+    {
+     "family": "Miller",
+     "given": "Russell",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Whelan",
+     "given": "Harvey",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Chrubasik",
+     "given": "Michael",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Whittaker",
+     "given": "David",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Duncan",
+     "given": "Paul",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Gregório",
+     "given": "João",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    }
+   ],
+   "container-title": "Data",
+   "DOI": "10.3390/data9120151",
+   "ISSN": "23065729",
+   "issued": {
+    "date-parts": [
+     [
+      2024
+     ]
+    ]
+   },
+   "page": "151",
+   "issue": "12",
+   "volume": "9",
+   "container-title-short": "Data (Basel)."
+  },
+  "bib": "R. Miller, H. Whelan, M. Chrubasik, D. Whittaker, P. Duncan, and J. Gregório, “A Framework for Current and New Data Quality Dimensions: An Overview,” *Data*, vol. 9, no. 12, p. 151, 2024, doi: 10.3390/data9120151."
+ },
+ "10": {
+  "citekey": "putra2022penerapan",
+  "id": "905ee263-5a13-3274-bf28-6333cb3623a0",
+  "itemData": {
+   "type": "article-journal",
+   "id": "905ee263-5a13-3274-bf28-6333cb3623a0",
+   "title": "Penerapan Log Analyzer untuk Mengetahui Lalu Lintas Jaringan berbasis Elasticsearch, Logstash, dan Kibana",
+   "author": [
+    {
+     "family": "Putra",
+     "given": "Muhammad Jafier Rama",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Saptono",
+     "given": "Henry",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    }
+   ],
+   "container-title": "Jurnal Informatika Terpadu",
+   "DOI": "10.54914/jit.v8i1.388",
+   "issued": {
+    "date-parts": [
+     [
+      2022
+     ]
+    ]
+   },
+   "page": "21-25",
+   "issue": "1",
+   "volume": "8",
+   "container-title-short": ""
+  },
+  "bib": "M. J. R. Putra and H. Saptono, “Penerapan Log Analyzer untuk Mengetahui Lalu Lintas Jaringan berbasis Elasticsearch, Logstash, dan Kibana,” *Jurnal Informatika Terpadu*, vol. 8, no. 1, pp. 21–25, 2022, doi: 10.54914/jit.v8i1.388."
+ },
+ "11": {
+  "citekey": "rafli2024analisis",
+  "id": "a69ad58e-a3a3-36de-ba3c-9dd0892181ad",
+  "itemData": {
+   "type": "article-journal",
+   "id": "a69ad58e-a3a3-36de-ba3c-9dd0892181ad",
+   "title": "Analisis dan Peningkatan Performa Log File Pada Server dengan ELK Stack",
+   "author": [
+    {
+     "family": "Rafli",
+     "given": "M. Nerdi",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Naf'an",
+     "given": "Emil",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Mandala",
+     "given": "Eka Praja Wiyata",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    }
+   ],
+   "container-title": "Jurnal Sarjana Teknik Informatika",
+   "DOI": "10.12928/jstie.v12i1.28235",
+   "ISSN": "2338-5197",
+   "issued": {
+    "date-parts": [
+     [
+      2024
+     ]
+    ]
+   },
+   "page": "1-9",
+   "issue": "1",
+   "volume": "12",
+   "container-title-short": ""
+  },
+  "bib": "M. N. Rafli, E. Naf’an, and E. P. W. Mandala, “Analisis dan Peningkatan Performa Log File Pada Server dengan ELK Stack,” *Jurnal Sarjana Teknik Informatika*, vol. 12, no. 1, pp. 1–9, 2024, doi: 10.12928/jstie.v12i1.28235."
+ },
+ "12": {
+  "citekey": "saputra2025desain",
+  "id": "b15dd743-0621-3661-a01e-2dfbdc26ac76",
+  "itemData": {
+   "type": "article-journal",
+   "id": "b15dd743-0621-3661-a01e-2dfbdc26ac76",
+   "title": "Desain dan Implementasi Monitoring Infrastruktur Perangkat Jaringan dan Server Menggunakan Grafana dan Prometheus",
+   "author": [
+    {
+     "family": "Saputra",
+     "given": "Muhamad Doni",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Husain",
+     "given": "",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Marzuki",
+     "given": "Khairan",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    }
+   ],
+   "container-title": "Jurnal Teknik Informatika dan Sistem Informasi (JATISI)",
+   "ISSN": "2407-4322",
+   "issued": {
+    "date-parts": [
+     [
+      2025
+     ]
+    ]
+   },
+   "page": "29-47",
+   "issue": "3",
+   "volume": "12",
+   "container-title-short": ""
+  },
+  "bib": "M. D. Saputra, Husain, and K. Marzuki, “Desain dan Implementasi Monitoring Infrastruktur Perangkat Jaringan dan Server Menggunakan Grafana dan Prometheus,” *Jurnal Teknik Informatika dan Sistem Informasi (JATISI)*, vol. 12, no. 3, pp. 29–47, 2025."
+ },
+ "13": {
+  "citekey": "ghani2024implementasi",
+  "id": "2203e820-7e0c-3291-a9d3-427e7adcc039",
+  "itemData": {
+   "type": "article-journal",
+   "id": "2203e820-7e0c-3291-a9d3-427e7adcc039",
+   "title": "Implementasi Extract, Transform, Load Process pada Perancangan Data Warehouse Terkait Kualitas Pendidikan di Kabupaten Serang",
+   "author": [
+    {
+     "family": "Ghani",
+     "given": "Raihan Abdul",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Kurniawan",
+     "given": "Rudi",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    }
+   ],
+   "container-title": "JATI (Jurnal Mahasiswa Teknik Informatika)",
+   "DOI": "10.36040/jati.v8i2.9081",
+   "issued": {
+    "date-parts": [
+     [
+      2024
+     ]
+    ]
+   },
+   "page": "2083-2090",
+   "issue": "2",
+   "volume": "8",
+   "container-title-short": ""
+  },
+  "bib": "R. A. Ghani and R. Kurniawan, “Implementasi Extract, Transform, Load Process pada Perancangan Data Warehouse Terkait Kualitas Pendidikan di Kabupaten Serang,” *JATI (Jurnal Mahasiswa Teknik Informatika)*, vol. 8, no. 2, pp. 2083–2090, 2024, doi: 10.36040/jati.v8i2.9081."
+ },
+ "14": {
+  "citekey": "ramadhanti2026pengembangan",
+  "id": "7a0e81a8-dd87-35c7-80fc-cb14f9f3ccd2",
+  "itemData": {
+   "type": "article-journal",
+   "id": "7a0e81a8-dd87-35c7-80fc-cb14f9f3ccd2",
+   "title": "Pengembangan Dashboard Interaktif untuk Visualisasi Data Peserta Pelatihan Menggunakan Google Looker Studio",
+   "author": [
+    {
+     "family": "Ramadhanti",
+     "given": "Egty Aulia",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Yusuf",
+     "given": "Ahmad",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Nugroho",
+     "given": "Bayu Adhi",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    }
+   ],
+   "container-title": "JATI (Jurnal Mahasiswa Teknik Informatika)",
+   "issued": {
+    "date-parts": [
+     [
+      2026
+     ]
+    ]
+   },
+   "page": "534-540",
+   "issue": "1",
+   "volume": "10",
+   "container-title-short": ""
+  },
+  "bib": "E. A. Ramadhanti, A. Yusuf, and B. A. Nugroho, “Pengembangan Dashboard Interaktif untuk Visualisasi Data Peserta Pelatihan Menggunakan Google Looker Studio,” *JATI (Jurnal Mahasiswa Teknik Informatika)*, vol. 10, no. 1, pp. 534–540, 2026."
+ },
+ "15": {
+  "citekey": "almasi2023usability",
+  "id": "d12cf5e8-ff60-3334-b9cf-138f7c66bc3f",
+  "itemData": {
+   "type": "article-journal",
+   "id": "d12cf5e8-ff60-3334-b9cf-138f7c66bc3f",
+   "title": "Usability Evaluation of Dashboards: A Systematic Literature Review of Tools",
+   "author": [
+    {
+     "family": "Almasi",
+     "given": "Sohrab",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Bahaadinbeigy",
+     "given": "Kambiz",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Ahmadi",
+     "given": "Hossein",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Sohrabei",
+     "given": "Solmaz",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Rabiei",
+     "given": "Reza",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    }
+   ],
+   "container-title": "BioMed Research International",
+   "DOI": "10.1155/2023/9990933",
+   "ISSN": "23146141",
+   "issued": {
+    "date-parts": [
+     [
+      2023
+     ]
+    ]
+   },
+   "page": "9990933",
+   "volume": "2023",
+   "container-title-short": "Biomed Res. Int."
+  },
+  "bib": "S. Almasi, K. Bahaadinbeigy, H. Ahmadi, S. Sohrabei, and R. Rabiei, “Usability Evaluation of Dashboards: A Systematic Literature Review of Tools,” *Biomed Res. Int.*, vol. 2023, p. 9990933, 2023, doi: 10.1155/2023/9990933."
+ },
+ "16": {
+  "citekey": "wulandari2022pengujian",
+  "id": "83a4941c-d214-387c-9694-0a88031b9d89",
+  "itemData": {
+   "type": "article-journal",
+   "id": "83a4941c-d214-387c-9694-0a88031b9d89",
+   "title": "Pengujian Aplikasi Sistem Informasi Akademik Berbasis Web Menggunakan Metode Black Box Testing Equivalence Partitioning",
+   "author": [
+    {
+     "family": "Wulandari",
+     "given": "Ayu Sri",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Saepudin",
+     "given": "Ahmad",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Kinanti",
+     "given": "Meitasya Putri",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Sudesi",
+     "given": "Ziki",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Saifudin",
+     "given": "Aries",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Yulianti",
+     "given": "Yulianti",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    }
+   ],
+   "container-title": "Jurnal Teknologi Sistem Informasi dan Aplikasi",
+   "DOI": "10.32493/jtsi.v5i2.17561",
+   "ISSN": "2654-3788",
+   "issued": {
+    "date-parts": [
+     [
+      2022
+     ]
+    ]
+   },
+   "page": "102-109",
+   "issue": "2",
+   "volume": "5",
+   "container-title-short": ""
+  },
+  "bib": "A. S. Wulandari, A. Saepudin, M. P. Kinanti, Z. Sudesi, A. Saifudin, and Y. Yulianti, “Pengujian Aplikasi Sistem Informasi Akademik Berbasis Web Menggunakan Metode Black Box Testing Equivalence Partitioning,” *Jurnal Teknologi Sistem Informasi dan Aplikasi*, vol. 5, no. 2, pp. 102–109, 2022, doi: 10.32493/jtsi.v5i2.17561."
+ },
+ "17": {
+  "citekey": "deshmukh2024validation",
+  "id": "d4f4d914-ac09-36ad-bc32-841e65ab8548",
+  "itemData": {
+   "type": "article-journal",
+   "id": "d4f4d914-ac09-36ad-bc32-841e65ab8548",
+   "title": "Validation of system usability scale as a usability metric to evaluate voice user interfaces",
+   "author": [
+    {
+     "family": "Deshmukh",
+     "given": "Akshay Madhav",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Chalmeta",
+     "given": "Ricardo",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    }
+   ],
+   "container-title": "PeerJ Computer Science",
+   "container-title-short": "PeerJ Comput. Sci.",
+   "DOI": "10.7717/peerj-cs.1918",
+   "ISSN": "23765992",
+   "issued": {
+    "date-parts": [
+     [
+      2024
+     ]
+    ]
+   },
+   "page": "e1918",
+   "volume": "10"
+  },
+  "bib": "A. M. Deshmukh and R. Chalmeta, “Validation of system usability scale as a usability metric to evaluate voice user interfaces,” *PeerJ Comput. Sci.*, vol. 10, p. e1918, 2024, doi: 10.7717/peerj-cs.1918."
+ },
+ "18": {
+  "citekey": "cahyani2024tinjauan",
+  "id": "07d26492-34fc-393f-80cf-f14b9ae98567",
+  "itemData": {
+   "type": "article-journal",
+   "id": "07d26492-34fc-393f-80cf-f14b9ae98567",
+   "title": "Tinjauan Literatur Sistematis Penerapan Metode dalam Pengembangan Sistem Informasi",
+   "author": [
+    {
+     "family": "Cahyani",
+     "given": "Annisa Putri Gita",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Mahdiana",
+     "given": "Deni",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    }
+   ],
+   "container-title": "Jurnal Teknik Informatika (JUTIF)",
+   "DOI": "10.52436/1.jutif.2024.5.4.1954",
+   "issued": {
+    "date-parts": [
+     [
+      2024
+     ]
+    ]
+   },
+   "page": "1001-1008",
+   "issue": "4",
+   "volume": "5",
+   "container-title-short": ""
+  },
+  "bib": "A. P. G. Cahyani and D. Mahdiana, “Tinjauan Literatur Sistematis Penerapan Metode dalam Pengembangan Sistem Informasi,” *Jurnal Teknik Informatika (JUTIF)*, vol. 5, no. 4, pp. 1001–1008, 2024, doi: 10.52436/1.jutif.2024.5.4.1954."
+ },
+ "19": {
+  "citekey": "memon2025purposive",
+  "id": "8f966f6c-ac7a-359f-8c40-9bca56f322f5",
+  "itemData": {
+   "type": "article-journal",
+   "id": "8f966f6c-ac7a-359f-8c40-9bca56f322f5",
+   "title": "Purposive Sampling: A Review and Guidelines for Quantitative Research",
+   "author": [
+    {
+     "family": "Memon",
+     "given": "Mumtaz Ali",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Thurasamy",
+     "given": "Ramayah",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Ting",
+     "given": "Hiram",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Cheah",
+     "given": "Jun-Hwa",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    }
+   ],
+   "container-title": "Journal of Applied Structural Equation Modeling",
+   "DOI": "10.47263/JASEM.9(1)01",
+   "issued": {
+    "date-parts": [
+     [
+      2025
+     ]
+    ]
+   },
+   "page": "1-23",
+   "issue": "1",
+   "volume": "9",
+   "container-title-short": ""
+  },
+  "bib": "M. A. Memon, R. Thurasamy, H. Ting, and J.-H. Cheah, “Purposive Sampling: A Review and Guidelines for Quantitative Research,” *Journal of Applied Structural Equation Modeling*, vol. 9, no. 1, pp. 1–23, 2025, doi: 10.47263/JASEM.9(1)01."
+ },
+ "20": {
+  "citekey": "baltes2022sampling",
+  "id": "bc5d7069-12e2-3c72-b438-9bea3d752d9e",
+  "itemData": {
+   "type": "article-journal",
+   "id": "bc5d7069-12e2-3c72-b438-9bea3d752d9e",
+   "title": "Sampling in software engineering research: a critical review and guidelines",
+   "author": [
+    {
+     "family": "Baltes",
+     "given": "Sebastian",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Ralph",
+     "given": "Paul",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    }
+   ],
+   "container-title": "Empirical Software Engineering",
+   "DOI": "10.1007/s10664-021-10072-8",
+   "ISSN": "1382-3256",
+   "issued": {
+    "date-parts": [
+     [
+      2022
+     ]
+    ]
+   },
+   "page": "94",
+   "issue": "4",
+   "volume": "27",
+   "container-title-short": "Empir. Softw. Eng."
+  },
+  "bib": "S. Baltes and P. Ralph, “Sampling in software engineering research: a critical review and guidelines,” *Empir. Softw. Eng.*, vol. 27, no. 4, p. 94, 2022, doi: 10.1007/s10664-021-10072-8."
+ },
+ "22": {
+  "citekey": "aghili2025protecting",
+  "id": "3d4920fa-f51a-3ab9-9b34-fd8dc0e7740a",
+  "itemData": {
+   "type": "article-journal",
+   "id": "3d4920fa-f51a-3ab9-9b34-fd8dc0e7740a",
+   "title": "Protecting Privacy in Software Logs: What Should Be Anonymized?",
+   "author": [
+    {
+     "family": "Aghili",
+     "given": "Roozbeh",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Li",
+     "given": "Heng",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Khomh",
+     "given": "Foutse",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    }
+   ],
+   "container-title": "Proceedings of the ACM on Software Engineering",
+   "DOI": "10.1145/3715779",
+   "issued": {
+    "date-parts": [
+     [
+      2025
+     ]
+    ]
+   },
+   "page": "FSE060",
+   "issue": "FSE",
+   "volume": "2",
+   "container-title-short": "Proc. ACM Softw. Eng."
+  },
+  "bib": "R. Aghili, H. Li, and F. Khomh, “Protecting Privacy in Software Logs: What Should Be Anonymized?,” *Proc. ACM Softw. Eng.*, vol. 2, no. FSE, Art. no. FSE060, 2025, doi: 10.1145/3715779."
+ },
+ "23": {
+  "citekey": "pham2025rcaeval",
+  "id": "4240602e-7812-31e3-8438-f3cd68c9dd7f",
+  "itemData": {
+   "type": "paper-conference",
+   "id": "4240602e-7812-31e3-8438-f3cd68c9dd7f",
+   "title": "RCAEval: A Benchmark for Root Cause Analysis of Microservice Systems with Telemetry Data",
+   "author": [
+    {
+     "family": "Pham",
+     "given": "Luan",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Zhang",
+     "given": "Hongyu",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Ha",
+     "given": "Huong",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Salim",
+     "given": "Flora",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Zhang",
+     "given": "Xiuzhen",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    }
+   ],
+   "container-title": "Companion Proceedings of the ACM on Web Conference 2025",
+   "DOI": "10.1145/3701716.3715290",
+   "ISBN": "9798400713316",
+   "issued": {
+    "date-parts": [
+     [
+      2025
+     ]
+    ]
+   },
+   "page": "777-780",
+   "publisher": "ACM",
+   "container-title-short": ""
+  },
+  "bib": "L. Pham, H. Zhang, H. Ha, F. Salim, and X. Zhang, “RCAEval: A Benchmark for Root Cause Analysis of Microservice Systems with Telemetry Data,” in *Companion Proceedings of the ACM on Web Conference 2025*, 2025, pp. 777–780, doi: 10.1145/3701716.3715290."
+ },
+ "24": {
+  "citekey": "degen2022big",
+  "id": "13845666-fe8e-3c2a-9dcc-12bff172ae35",
+  "itemData": {
+   "type": "article-journal",
+   "id": "13845666-fe8e-3c2a-9dcc-12bff172ae35",
+   "title": "Big I Notation to Estimate the Interaction Complexity of Interaction Concepts",
+   "author": [
+    {
+     "family": "Degen",
+     "given": "Helmut",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    }
+   ],
+   "container-title": "International Journal of Human-Computer Interaction",
+   "container-title-short": "Int. J. Hum. Comput. Interact.",
+   "DOI": "10.1080/10447318.2021.2004699",
+   "ISSN": "15327590",
+   "issued": {
+    "date-parts": [
+     [
+      2022
+     ]
+    ]
+   },
+   "page": "1504-1528",
+   "issue": "16",
+   "volume": "38"
+  },
+  "bib": "H. Degen, “Big I Notation to Estimate the Interaction Complexity of Interaction Concepts,” *International Journal of Human–Computer Interaction*, vol. 38, no. 16, pp. 1504–1528, 2022, doi: 10.1080/10447318.2021.2004699."
+ },
+ "25": {
+  "citekey": "zhu2023loghub",
+  "id": "60875b48-369f-3080-b608-a87c004a2dcf",
+  "itemData": {
+   "type": "paper-conference",
+   "id": "60875b48-369f-3080-b608-a87c004a2dcf",
+   "title": "Loghub: A Large Collection of System Log Datasets for AI-driven Log Analytics",
+   "author": [
+    {
+     "family": "Zhu",
+     "given": "Jieming",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "He",
+     "given": "Shilin",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "He",
+     "given": "Pinjia",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Liu",
+     "given": "Jinyang",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Lyu",
+     "given": "Michael R.",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    }
+   ],
+   "container-title": "2023 IEEE 34th International Symposium on Software Reliability Engineering (ISSRE)",
+   "issued": {
+    "date-parts": [
+     [
+      2023
+     ]
+    ]
+   },
+   "container-title-short": "",
+   "DOI": "10.1109/ISSRE59848.2023.00071",
+   "ISBN": "9798350315943",
+   "page": "355-366",
+   "publisher": "IEEE"
+  },
+  "bib": "J. Zhu, S. He, P. He, J. Liu, and M. R. Lyu, “Loghub: A Large Collection of System Log Datasets for AI-driven Log Analytics,” in *2023 IEEE 34th International Symposium on Software Reliability Engineering (ISSRE)*, 2023, pp. 355–366, doi: 10.1109/ISSRE59848.2023.00071."
+ },
+ "26": {
+  "citekey": "jiang2024largescale",
+  "id": "af8e0ecf-f91a-36a5-8f86-9d0198106f4b",
+  "itemData": {
+   "type": "paper-conference",
+   "id": "af8e0ecf-f91a-36a5-8f86-9d0198106f4b",
+   "title": "A Large-Scale Evaluation for Log Parsing Techniques: How Far Are We?",
+   "author": [
+    {
+     "family": "Jiang",
+     "given": "Zhihan",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Liu",
+     "given": "Jinyang",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Huang",
+     "given": "Junjie",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Li",
+     "given": "Yichen",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Huo",
+     "given": "Yintong",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Gu",
+     "given": "Jiazhen",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Chen",
+     "given": "Zhuangbin",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Zhu",
+     "given": "Jieming",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Lyu",
+     "given": "Michael R.",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    }
+   ],
+   "container-title": "Proceedings of the 33rd ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA 2024)",
+   "issued": {
+    "date-parts": [
+     [
+      2024
+     ]
+    ]
+   },
+   "container-title-short": "",
+   "DOI": "10.1145/3650212.3652123",
+   "ISBN": "9798400706127",
+   "page": "223-234",
+   "publisher": "ACM"
+  },
+  "bib": "Z. Jiang *et al.*, “A Large-Scale Evaluation for Log Parsing Techniques: How Far Are We?,” in *Proceedings of the 33rd ACM SIGSOFT International Symposium on Software Testing and Analysis (ISSTA 2024)*, 2024, pp. 223–234, doi: 10.1145/3650212.3652123."
+ },
+ "27": {
+  "citekey": "chua2024web",
+  "id": "7054eaca-5cb5-3186-bf43-d93165ccc6b2",
+  "itemData": {
+   "type": "article-journal",
+   "id": "7054eaca-5cb5-3186-bf43-d93165ccc6b2",
+   "title": "Web Traffic Anomaly Detection Using Isolation Forest",
+   "author": [
+    {
+     "family": "Chua",
+     "given": "Wilson",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Pajas",
+     "given": "Arsenn Lorette Diamond",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Castro",
+     "given": "Crizelle Shane",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Panganiban",
+     "given": "Sean Patrick",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Pasuquin",
+     "given": "April Joy",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Purganan",
+     "given": "Merwin Jan",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Malupeng",
+     "given": "Rica",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Pingad",
+     "given": "Divine Jessa",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Orolfo",
+     "given": "John Paul",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Lua",
+     "given": "Haron Hakeen",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Velasco",
+     "given": "Lemuel Clark",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    }
+   ],
+   "container-title": "Informatics",
+   "issued": {
+    "date-parts": [
+     [
+      2024
+     ]
+    ]
+   },
+   "container-title-short": "",
+   "DOI": "10.3390/informatics11040083",
+   "ISSN": "22279709",
+   "volume": "11",
+   "issue": "4",
+   "page": "83"
+  },
+  "bib": "W. Chua *et al.*, “Web Traffic Anomaly Detection Using Isolation Forest,” *Informatics*, vol. 11, no. 4, p. 83, 2024, doi: 10.3390/informatics11040083."
+ },
+ "28": {
+  "citekey": "chu2025empirical",
+  "id": "274ea5a2-26cf-3595-a96e-624010d6d5aa",
+  "itemData": {
+   "type": "paper-conference",
+   "id": "274ea5a2-26cf-3595-a96e-624010d6d5aa",
+   "title": "An Empirical Characterization of Outages and Incidents in Public Services for Large Language Models",
+   "author": [
+    {
+     "family": "Chu",
+     "given": "Xiaoyu",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Talluri",
+     "given": "Sacheendra",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Lu",
+     "given": "Qingxian",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Iosup",
+     "given": "Alexandru",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    }
+   ],
+   "container-title": "Proceedings of the 16th ACM/SPEC International Conference on Performance Engineering (ICPE '25)",
+   "issued": {
+    "date-parts": [
+     [
+      2025
+     ]
+    ]
+   },
+   "container-title-short": "",
+   "DOI": "10.1145/3676151.3719372",
+   "ISBN": "9798400710735",
+   "page": "69-80",
+   "publisher": "ACM"
+  },
+  "bib": "X. Chu, S. Talluri, Q. Lu, and A. Iosup, “An Empirical Characterization of Outages and Incidents in Public Services for Large Language Models,” in *Proceedings of the 16th ACM/SPEC International Conference on Performance Engineering (ICPE '25)*, 2025, pp. 69–80, doi: 10.1145/3676151.3719372."
+ },
+ "29": {
+  "citekey": "benova2023web",
+  "id": "3f62d544-6cba-318a-8ffe-e1f673f9fb39",
+  "itemData": {
+   "type": "article-journal",
+   "id": "3f62d544-6cba-318a-8ffe-e1f673f9fb39",
+   "title": "Web server load prediction and anomaly detection from hypertext transfer protocol logs",
+   "author": [
+    {
+     "family": "Benova",
+     "given": "Lenka",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Hudec",
+     "given": "Ladislav",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    }
+   ],
+   "container-title": "International Journal of Electrical and Computer Engineering (IJECE)",
+   "issued": {
+    "date-parts": [
+     [
+      2023
+     ]
+    ]
+   },
+   "container-title-short": "",
+   "DOI": "10.11591/ijece.v13i5.pp5165-5178",
+   "ISSN": "20888708",
+   "volume": "13",
+   "issue": "5",
+   "page": "5165-5178"
+  },
+  "bib": "L. Benova and L. Hudec, “Web server load prediction and anomaly detection from hypertext transfer protocol logs,” *International Journal of Electrical and Computer Engineering (IJECE)*, vol. 13, no. 5, pp. 5165–5178, 2023, doi: 10.11591/ijece.v13i5.pp5165-5178."
+ },
+ "30": {
+  "citekey": "antonelli2023aguter",
+  "id": "a5ac6fb0-4c77-3b56-9e74-5d169aac20af",
+  "itemData": {
+   "type": "article-journal",
+   "id": "a5ac6fb0-4c77-3b56-9e74-5d169aac20af",
+   "title": "AGUTER a platform for automated generation of user acceptance tests from requirements specifications",
+   "author": [
+    {
+     "family": "Antonelli",
+     "given": "Leandro",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Camilleri",
+     "given": "Guy",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Torres",
+     "given": "Diego",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Zarate",
+     "given": "Pascale",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    }
+   ],
+   "container-title": "Kybernetes",
+   "issued": {
+    "date-parts": [
+     [
+      2023
+     ]
+    ]
+   },
+   "container-title-short": "",
+   "DOI": "10.1108/K-04-2021-0252",
+   "ISSN": "0368492X",
+   "volume": "52",
+   "issue": "1",
+   "page": "44-63"
+  },
+  "bib": "L. Antonelli, G. Camilleri, D. Torres, and P. Zarate, “AGUTER a platform for automated generation of user acceptance tests from requirements specifications,” *Kybernetes*, vol. 52, no. 1, pp. 44–63, 2023, doi: 10.1108/K-04-2021-0252."
+ },
+ "31": {
+  "citekey": "savitri2025design",
+  "id": "b4145c12-04e9-3993-8982-aa743e87fe3d",
+  "itemData": {
+   "type": "article-journal",
+   "id": "b4145c12-04e9-3993-8982-aa743e87fe3d",
+   "title": "Design of Real-Time Project Monitoring Dashboard Using Kimball's Data Warehouse Approach and Google Data Studio",
+   "author": [
+    {
+     "family": "Savitri",
+     "given": "Ni Kadek Wiliya",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Sandhiyasa",
+     "given": "I Made Subrata",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Fittryani",
+     "given": "Yuri Prima",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Sudipa",
+     "given": "I Gede Iwan",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Putra",
+     "given": "Desak Made Dwi Utami",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    }
+   ],
+   "container-title": "Sinkron: Jurnal dan Penelitian Teknik Informatika",
+   "issued": {
+    "date-parts": [
+     [
+      2025
+     ]
+    ]
+   },
+   "container-title-short": "",
+   "DOI": "10.33395/sinkron.v9i3.14801",
+   "ISSN": "25412019",
+   "volume": "9",
+   "issue": "3",
+   "page": "1050-1061"
+  },
+  "bib": "N. K. W. Savitri, I. M. S. Sandhiyasa, Y. P. Fittryani, I. G. I. Sudipa, and D. M. D. U. Putra, “Design of Real-Time Project Monitoring Dashboard Using Kimball’s Data Warehouse Approach and Google Data Studio,” *Sinkron: Jurnal dan Penelitian Teknik Informatika*, vol. 9, no. 3, pp. 1050–1061, 2025, doi: 10.33395/sinkron.v9i3.14801."
+ },
+ "32": {
+  "citekey": "andrzejewska2022structured",
+  "id": "8e3525af-185d-33f5-a49b-a7577e94ba16",
+  "itemData": {
+   "type": "article-journal",
+   "id": "8e3525af-185d-33f5-a49b-a7577e94ba16",
+   "title": "Do Structured Flowcharts Outperform Pseudocode? Evidence From Eye Movements",
+   "author": [
+    {
+     "family": "Andrzejewska",
+     "given": "Magdalena",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Stolińska",
+     "given": "Anna",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    }
+   ],
+   "container-title": "IEEE Access",
+   "issued": {
+    "date-parts": [
+     [
+      2022
+     ]
+    ]
+   },
+   "container-title-short": "",
+   "DOI": "10.1109/ACCESS.2022.3230981",
+   "ISSN": "2169-3536",
+   "volume": "10",
+   "issue": "",
+   "page": "132965-132975"
+  },
+  "bib": "M. Andrzejewska and A. Stolińska, “Do Structured Flowcharts Outperform Pseudocode? Evidence From Eye Movements,” *IEEE Access*, vol. 10, pp. 132965–132975, 2022, doi: 10.1109/ACCESS.2022.3230981."
+ },
+ "33": {
+  "citekey": "rospricilia2024pemodelan",
+  "id": "9093d66d-7b58-363c-b3ef-e878e94b0653",
+  "itemData": {
+   "type": "article-journal",
+   "id": "9093d66d-7b58-363c-b3ef-e878e94b0653",
+   "title": "Pemodelan Integration Use Case (IUC): Perancangan Use Case Diagram (UML) untuk Sistem-sistem yang Terintegrasi",
+   "author": [
+    {
+     "family": "Rospricilia",
+     "given": "Tita Ayu",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Ma'ady",
+     "given": "Mochamad Nizar Palefi",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    }
+   ],
+   "container-title": "INTEGER: Journal of Information Technology",
+   "issued": {
+    "date-parts": [
+     [
+      2024
+     ]
+    ]
+   },
+   "container-title-short": "",
+   "DOI": "10.31284/j.integer.2024.v9i2.6345",
+   "ISSN": "2477-5274",
+   "volume": "9",
+   "issue": "2",
+   "page": "165"
+  },
+  "bib": "T. A. Rospricilia and M. N. P. Ma’ady, “Pemodelan Integration Use Case (IUC): Perancangan Use Case Diagram (UML) untuk Sistem-sistem yang Terintegrasi,” *INTEGER: Journal of Information Technology*, vol. 9, no. 2, p. 165, 2024, doi: 10.31284/j.integer.2024.v9i2.6345."
+ },
+ "34": {
+  "citekey": "hampel2022creating",
+  "id": "bf18c7f7-8ab8-38bc-9f8e-8ba7e8c5e88e",
+  "itemData": {
+   "type": "article-journal",
+   "id": "bf18c7f7-8ab8-38bc-9f8e-8ba7e8c5e88e",
+   "title": "Creating the Conceptual and Logical Model of a Journal Database",
+   "author": [
+    {
+     "family": "Hampel",
+     "given": "György",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    }
+   ],
+   "container-title": "Analecta Technica Szegedinensia",
+   "issued": {
+    "date-parts": [
+     [
+      2022
+     ]
+    ]
+   },
+   "container-title-short": "",
+   "DOI": "10.14232/analecta.2022.1.110-121",
+   "ISSN": "2064-7964",
+   "volume": "16",
+   "issue": "1",
+   "page": "110-121"
+  },
+  "bib": "G. Hampel, “Creating the Conceptual and Logical Model of a Journal Database,” *Analecta Technica Szegedinensia*, vol. 16, no. 1, pp. 110–121, 2022, doi: 10.14232/analecta.2022.1.110-121."
+ },
+ "35": {
+  "citekey": "jongeling2025informal",
+  "id": "3d4ec13a-5d91-31eb-956c-a21180c65284",
+  "itemData": {
+   "type": "article-journal",
+   "id": "3d4ec13a-5d91-31eb-956c-a21180c65284",
+   "title": "How are informal diagrams used in software engineering? An exploratory study of open-source and industrial practices",
+   "author": [
+    {
+     "family": "Jongeling",
+     "given": "Robbert",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Cicchetti",
+     "given": "Antonio",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Ciccozzi",
+     "given": "Federico",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    }
+   ],
+   "container-title": "Software and Systems Modeling",
+   "issued": {
+    "date-parts": [
+     [
+      2025
+     ]
+    ]
+   },
+   "container-title-short": "",
+   "DOI": "10.1007/s10270-024-01252-3",
+   "ISSN": "1619-1366",
+   "volume": "24",
+   "issue": "3",
+   "page": "601-613"
+  },
+  "bib": "R. Jongeling, A. Cicchetti, and F. Ciccozzi, “How are informal diagrams used in software engineering? An exploratory study of open-source and industrial practices,” *Software and Systems Modeling*, vol. 24, no. 3, pp. 601–613, 2025, doi: 10.1007/s10270-024-01252-3."
+ },
+ "36": {
+  "citekey": "hassan2021survey",
+  "id": "4766d0ea-ac60-3218-9f25-c6c8647eaf9f",
+  "itemData": {
+   "type": "article-journal",
+   "id": "4766d0ea-ac60-3218-9f25-c6c8647eaf9f",
+   "title": "Survey on serverless computing",
+   "author": [
+    {
+     "family": "Hassan",
+     "given": "Hassan B.",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Barakat",
+     "given": "Saman A.",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    },
+    {
+     "family": "Sarhan",
+     "given": "Qusay I.",
+     "parse-names": false,
+     "dropping-particle": "",
+     "non-dropping-particle": ""
+    }
+   ],
+   "container-title": "Journal of Cloud Computing",
+   "issued": {
+    "date-parts": [
+     [
+      2021
+     ]
+    ]
+   },
+   "container-title-short": "",
+   "DOI": "10.1186/s13677-021-00253-7",
+   "ISSN": "2192-113X",
+   "volume": "10",
+   "issue": "1",
+   "page": "1-29"
+  },
+  "bib": "H. B. Hassan, S. A. Barakat, and Q. I. Sarhan, “Survey on serverless computing,” *Journal of Cloud Computing*, vol. 10, no. 1, art. 39, pp. 1–29, 2021, doi: 10.1186/s13677-021-00253-7."
+ }
+}

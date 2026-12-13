@@ -1,0 +1,37 @@
+columns:
+- name: 'No'
+  width: 600
+  center: true
+- name: Simbol
+  width: 2300
+- name: Nama
+  width: 1700
+  center: true
+- name: Keterangan
+  width: 3903
+rows:
+- 'No': '1'
+  Simbol:
+    symbol: architecture-component
+  Nama: Komponen
+  Keterangan: Layanan atau proses yang mengolah data, misalnya Cloud Run Job atau Looker Studio
+- 'No': '2'
+  Simbol:
+    symbol: architecture-data-store
+  Nama: Penyimpanan data
+  Keterangan: Tabel atau kumpulan tabel tempat data disimpan, misalnya *layer raw* dan *mart*
+- 'No': '3'
+  Simbol:
+    symbol: architecture-service-group
+  Nama: Kelompok
+  Keterangan: Batas yang mengelompokkan komponen dalam satu wilayah atau layanan, misalnya BigQuery
+- 'No': '4'
+  Simbol:
+    symbol: architecture-user
+  Nama: Pengguna
+  Keterangan: Orang yang memakai keluaran sistem
+- 'No': '5'
+  Simbol:
+    symbol: architecture-data-flow
+  Nama: Aliran data
+  Keterangan: Arah perpindahan data atau pemicu; label menjelaskan cara perpindahannya

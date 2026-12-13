@@ -1,0 +1,23 @@
+columns:
+- name: Tahap
+  width: 1800
+- name: Aktivitas
+  width: 4103
+- name: Luaran
+  width: 2600
+rows:
+- Tahap: Analisis kebutuhan
+  Aktivitas: Studi literatur, penelusuran sumber data, profil data sumber
+  Luaran: Daftar KF dan KNF (subbab 3.3.3)
+- Tahap: Desain sistem
+  Aktivitas: Perancangan arsitektur, aturan pemetaan, *use case*, ERD *data mart*, dan antarmuka dasbor
+  Luaran: Gambar 3.4–3.7 dan spesifikasi tabel
+- Tahap: Implementasi
+  Aktivitas: Pemuatan S1 dan S2, pengambil API S3, repositori Dataform (SQLX), dan dasbor Looker Studio
+  Luaran: '*Pipeline* ETL dan dasbor yang berjalan'
+- Tahap: Pengujian
+  Aktivitas: Rekonsiliasi baris, *assertions* *staging* dan *mart*, *black-box*, dan UAT
+  Luaran: Hasil pengujian H1–H3
+- Tahap: Pemeliharaan
+  Aktivitas: Perbaikan cacat temuan pengujian, penyesuaian *assertions*, dan dokumentasi
+  Luaran: Versi akhir kode di Git dan panduan penggunaan

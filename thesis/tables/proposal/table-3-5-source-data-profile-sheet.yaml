@@ -1,0 +1,43 @@
+columns:
+- name: 'No'
+  width: 500
+  center: true
+- name: Aspek
+  width: 2400
+- name: Indikator
+  width: 3103
+- name: Hasil (S1/S2/S3)
+  width: 2500
+rows:
+- 'No': '1'
+  Aspek: Jumlah data
+  Indikator: Jumlah baris atau objek per file dan per pengambilan API
+  Hasil (S1/S2/S3): ''
+- 'No': '2'
+  Aspek: Struktur
+  Indikator: Kolom atau *field* yang tersedia dan tipe datanya
+  Hasil (S1/S2/S3): ''
+- 'No': '3'
+  Aspek: Format waktu
+  Indikator: Pola *timestamp*, ketersediaan tahun, dan zona waktu
+  Hasil (S1/S2/S3): ''
+- 'No': '4'
+  Aspek: Istilah *severity*
+  Indikator: Nilai *level*, kode status, atau *impact* yang dipakai
+  Hasil (S1/S2/S3): ''
+- 'No': '5'
+  Aspek: Nilai kosong
+  Indikator: Persentase kolom wajib yang kosong
+  Hasil (S1/S2/S3): ''
+- 'No': '6'
+  Aspek: Duplikat
+  Indikator: Persentase baris atau insiden yang muncul lebih dari sekali
+  Hasil (S1/S2/S3): ''
+- 'No': '7'
+  Aspek: Baris tidak sesuai format
+  Indikator: Jumlah baris yang gagal dipisahkan dengan pola yang ditetapkan
+  Hasil (S1/S2/S3): ''
+- 'No': '8'
+  Aspek: Data pribadi
+  Indikator: Keberadaan alamat IP, nama pengguna, atau *user agent*
+  Hasil (S1/S2/S3): ''

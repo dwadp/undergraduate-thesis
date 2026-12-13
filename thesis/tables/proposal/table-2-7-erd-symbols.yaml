@@ -1,0 +1,37 @@
+columns:
+- name: 'No'
+  width: 600
+  center: true
+- name: Simbol
+  width: 2300
+- name: Nama
+  width: 1700
+  center: true
+- name: Keterangan
+  width: 3903
+rows:
+- 'No': '1'
+  Simbol:
+    symbol: erd-entity
+  Nama: Entitas (tabel)
+  Keterangan: Objek data yang disimpan; bagian atas berisi nama tabel dan bagian bawah berisi atributnya
+- 'No': '2'
+  Simbol:
+    symbol: erd-primary-key
+  Nama: '*Primary key* (PK)'
+  Keterangan: Atribut yang nilainya unik dan menjadi pengenal setiap baris
+- 'No': '3'
+  Simbol:
+    symbol: erd-foreign-key
+  Nama: '*Foreign key* (FK)'
+  Keterangan: Atribut yang merujuk ke *primary key* pada tabel lain
+- 'No': '4'
+  Simbol:
+    symbol: erd-attribute
+  Nama: Atribut
+  Keterangan: Kolom yang menjelaskan sifat entitas
+- 'No': '5'
+  Simbol:
+    symbol: erd-one-to-many
+  Nama: 'Relasi 1 : N'
+  Keterangan: Satu baris pada tabel pertama berhubungan dengan banyak baris pada tabel kedua

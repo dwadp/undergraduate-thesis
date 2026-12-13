@@ -1,0 +1,64 @@
+# Settings for building and publishing the thesis documents.
+student:
+  name: I Dewa Made Adi Perdana Putra
+  nim: "2615444004"
+
+# Google Drive-synced folder that holds the published documents.
+# Override with the KULIAH_DIR environment variable when needed.
+kuliah_dir: ~/Documents/Kuliah PNB JTI - RPL 2026 - 2027
+
+# Front matter (cover, approval pages, lists). Text in «» is a highlighted placeholder.
+front_matter:
+  title_lines:
+    - PENGEMBANGAN DATA PIPELINE ETL BERBASIS DATAFORM
+    - UNTUK INTEGRASI DATA LOG ERROR MULTISUMBER
+    - PADA GOOGLE CLOUD PLATFORM
+  year: "2026"
+  place: Bukit Jimbaran
+  institution_lines:
+    - PROGRAM STUDI SARJANA TERAPAN
+    - TEKNOLOGI REKAYASA PERANGKAT LUNAK
+    - JURUSAN TEKNOLOGI INFORMASI
+    - POLITEKNIK NEGERI BALI
+  advisors:
+    - {name: «Nama Dosen Pembimbing 1», nip: «NIP Dosen Pembimbing 1»}
+    - {name: «Nama Dosen Pembimbing 2», nip: «NIP Dosen Pembimbing 2»}
+  examiners:
+    - {name: «Nama Dosen Penguji 1», nip: «NIP Dosen Penguji 1»}
+    - {name: «Nama Dosen Penguji 2», nip: «NIP Dosen Penguji 2»}
+  coordinator:
+    role_lines: [Koordinator Program Studi Sarjana Terapan, Teknologi Rekayasa Perangkat Lunak]
+    name: Ni Gusti Ayu Putu Harry Saptarini, S.Kom., M.Cs.
+    nip: "197609042006042001"
+
+documents:
+  proposal:
+    file_pattern: "Proposal Skripsi Bab {chapter}_{nim}_{name} (Revisi 1).docx"
+    front_file_pattern: "Proposal Skripsi Bagian Awal_{nim}_{name} (Revisi 1).docx"
+    combined_file_pattern: "Proposal Skripsi_{nim}_{name} (Revisi 1).docx"
+    cover_label: PROPOSAL SKRIPSI
+    # Front pages in order; generated lists follow them (Daftar Isi, Daftar Tabel, Daftar Gambar).
+    front_pages: [cover, proposal-approval, proposal-ratification]
+    publish_dir: "Proposal/Revisi 1 (2026-12-04) - Masukan Pembimbing"
+    chapters:
+      - {id: I, source: content/proposal/chapter-1.md}
+      - {id: II, source: content/proposal/chapter-2.md}
+      - {id: III, source: content/proposal/chapter-3.md}
+  thesis:
+    file_pattern: "Skripsi Bab {chapter}_{nim}_{name} (Draf Kerangka).docx"
+    # Front matter and the combined document are enabled once the full thesis
+    # (Bab I-V, abstract, foreword) exists; see front_pages under proposal.
+    publish_dir: "Skripsi/Draf Bab IV-V (2026-12-07) - Kerangka"
+    chapters:
+      - {id: IV, source: content/thesis/chapter-4.md}
+      - {id: V, source: content/thesis/chapter-5.md}
+
+# Build order for page numbering. Each chapter starts on the page after the
+# previous chapter's body; the bibliography pages of each file are not counted.
+build_order:
+  - [proposal, I]
+  - [proposal, II]
+  - [proposal, III]
+  - [thesis, IV]
+  - [thesis, V]
+first_page: 1

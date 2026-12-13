@@ -1,0 +1,32 @@
+columns:
+- name: Kode
+  width: 700
+  center: true
+- name: Kondisi Sebelum
+  width: 2500
+- name: Kondisi Sesudah
+  width: 3003
+- name: Bukti
+  width: 2300
+font_size: 8.5
+rows:
+- Kode: M1
+  Kondisi Sebelum: Tiga sumber dibuka dan dibaca terpisah
+  Kondisi Sesudah: Ketiga sumber termuat ke satu *data mart* dan tampil di satu dasbor
+  Bukti: Tabel 4.7; Gambar 4.6
+- Kode: M2
+  Kondisi Sebelum: Waktu dan *severity* disamakan manual
+  Kondisi Sesudah: Waktu tersimpan dalam UTC dan *severity* diseragamkan otomatis
+  Bukti: BB-05; pemeriksaan zona waktu pada Tabel 4.9
+- Kode: M3
+  Kondisi Sebelum: Masalah kualitas tidak terukur
+  Kondisi Sesudah: Baris bermasalah dihitung per aturan pada *staging* dan *mart*
+  Bukti: Tabel 4.9, 4.10; Gambar 4.8
+- Kode: M4
+  Kondisi Sebelum: Alamat IP tampil apa adanya
+  Kondisi Sesudah: Alamat IP tersimpan sebagai *hash*
+  Bukti: BB-08; Gambar 4.5
+- Kode: M5
+  Kondisi Sebelum: Analisis manual di *spreadsheet*
+  Kondisi Sesudah: '*Pipeline* terjadwal dan kode di Git'
+  Bukti: Gambar 4.2, 4.4; Tabel 4.2

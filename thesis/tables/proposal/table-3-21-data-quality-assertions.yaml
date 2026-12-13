@@ -1,0 +1,20 @@
+columns:
+- name: Dimensi
+  width: 1500
+- name: Jenis *Assertion*
+  width: 1600
+- name: Aturan
+  width: 5403
+rows:
+- Dimensi: Kelengkapan
+  Jenis *Assertion*: '*nonNull*'
+  Aturan: Kolom event_ts_utc, source_key, component, severity_norm, dan error_code tidak boleh kosong
+- Dimensi: Validitas
+  Jenis *Assertion*: '*rowConditions*'
+  Aturan: Kode status HTTP 100–599; severity_norm dalam daftar INFO, WARN, ERROR, CRITICAL; *impact* dalam daftar none, minor, major, critical; waktu dapat diurai menjadi TIMESTAMP
+- Dimensi: Keunikan
+  Jenis *Assertion*: '*uniqueKey*'
+  Aturan: record_hash tidak boleh berulang
+- Dimensi: Konsistensi zona waktu
+  Jenis *Assertion*: '*rowConditions*'
+  Aturan: Waktu kejadian tersimpan sebagai TIMESTAMP UTC; teks waktu dengan zona selain UTC dianggap belum konsisten

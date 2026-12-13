@@ -1,0 +1,30 @@
+columns:
+- name: Layanan
+  width: 2000
+- name: Fungsi
+  width: 4103
+- name: Peran pada Penelitian
+  width: 2400
+font_size: 8.5
+rows:
+- Layanan: Cloud Storage
+  Fungsi: Penyimpanan objek untuk file dalam berbagai format
+  Peran pada Penelitian: Menyimpan file S1, S2, dan JSON S3 sebelum dimuat
+- Layanan: BigQuery
+  Fungsi: '*Data warehouse serverless* yang dikueri dengan SQL [@berisha2022big]'
+  Peran pada Penelitian: '*Layer raw*, *staging*, *mart*, dan tabel audit'
+- Layanan: Dataform
+  Fungsi: Alat transformasi berbasis SQLX di BigQuery; mendefinisikan tabel sebagai kode, mengatur urutan dependensi, terhubung dengan Git, dan menyediakan *assertions*
+  Peran pada Penelitian: Transformasi *staging* dan *mart* serta pemeriksaan kualitas data
+- Layanan: Cloud Run Job
+  Fungsi: Menjalankan kode dalam kontainer sampai selesai tanpa mengelola server [@hassan2021survey]
+  Peran pada Penelitian: Menjalankan skrip Python pengambil API GitHub Status
+- Layanan: Cloud Scheduler
+  Fungsi: Memicu tugas sesuai jadwal *cron*
+  Peran pada Penelitian: Memicu Cloud Run Job setiap hari
+- Layanan: Identity and Access Management (IAM)
+  Fungsi: Mengatur siapa yang boleh mengakses sumber daya dan tindakan apa yang diizinkan
+  Peran pada Penelitian: Membatasi hak akses sesuai peran
+- Layanan: Looker Studio
+  Fungsi: Layanan visualisasi data dan pembuatan dasbor [@ramadhanti2026pengembangan]
+  Peran pada Penelitian: Menyajikan dasbor log *error*

@@ -1,0 +1,64 @@
+columns:
+- name: 'No'
+  width: 700
+  center: true
+- name: '*Use Case*'
+  width: 2500
+- name: Aktor
+  width: 1700
+- name: Deskripsi
+  width: 2603
+- name: KF
+  width: 1000
+font_size: 8.5
+rows:
+- 'No': UC-01
+  '*Use Case*': Melihat tren *error* per sumber
+  Aktor: '*Cloud Engineer*'
+  Deskripsi: Melihat kartu ringkasan dan grafik jumlah *error* per sumber dan waktu
+  KF: KF-06
+- 'No': UC-02
+  '*Use Case*': Memfilter sumber, waktu, *severity*, dan kategori
+  Aktor: '*Cloud Engineer*'
+  Deskripsi: Mempersempit data yang ditampilkan dasbor
+  KF: KF-06
+- 'No': UC-03
+  '*Use Case*': Melihat rincian entri *error* (*drill-down*)
+  Aktor: '*Cloud Engineer*'
+  Deskripsi: Memilih titik grafik untuk melihat entri *error* pada rentang yang sama; memperluas UC-01
+  KF: KF-06
+- 'No': UC-04
+  '*Use Case*': Melihat hasil pemeriksaan kualitas data
+  Aktor: '*Cloud Engineer*'
+  Deskripsi: Membandingkan jumlah baris bermasalah pada *staging* dan *mart*
+  KF: KF-07
+- 'No': UC-05
+  '*Use Case*': Memuat data sumber ke BigQuery
+  Aktor: Administrator *Pipeline*
+  Deskripsi: Mengunggah file ke Cloud Storage dan menjalankan *load job*
+  KF: KF-01
+- 'No': UC-06
+  '*Use Case*': Mengelola transformasi dan *assertions*
+  Aktor: Administrator *Pipeline*
+  Deskripsi: Mengubah kode SQLX di repositori Dataform
+  KF: KF-03, KF-05
+- 'No': UC-07
+  '*Use Case*': Memantau rekonsiliasi dan hasil eksekusi
+  Aktor: Administrator *Pipeline*
+  Deskripsi: Memeriksa load_audit, quality_result, dan riwayat eksekusi
+  KF: KF-05
+- 'No': UC-08
+  '*Use Case*': Mengelola hak akses dan *hashing* data pribadi
+  Aktor: Administrator *Pipeline*
+  Deskripsi: Mengatur peran IAM dan aturan penyamaran
+  KF: KF-04
+- 'No': UC-09
+  '*Use Case*': Mengambil data GitHub Status
+  Aktor: Penjadwal
+  Deskripsi: Memicu Cloud Run Job setiap hari
+  KF: KF-02
+- 'No': UC-10
+  '*Use Case*': Menjalankan *workflow* Dataform
+  Aktor: Penjadwal
+  Deskripsi: Menjalankan transformasi dan *assertions* setiap hari
+  KF: KF-03, KF-05

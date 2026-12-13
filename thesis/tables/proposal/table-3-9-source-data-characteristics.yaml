@@ -1,0 +1,27 @@
+columns:
+- name: Sumber
+  width: 1300
+- name: Format Waktu
+  width: 2400
+- name: Penanda *Error*
+  width: 2400
+- name: Masalah yang Perlu Ditangani
+  width: 2403
+font_size: 8.5
+rows:
+- Sumber: S1 Apache
+  Format Waktu: “Sun Dec 04 04:47:44 2005”, tanpa zona waktu
+  Penanda *Error*: '*Level* notice dan error'
+  Masalah yang Perlu Ditangani: Zona waktu harus diasumsikan dan didokumentasikan; pesan berulang dengan pola sama
+- Sumber: S1 OpenSSH
+  Format Waktu: Kolom bulan, tanggal, dan jam terpisah (“Dec”, “10”, “06:55:46”), tanpa tahun
+  Penanda *Error*: Isi pesan, misalnya *Failed password* dan *Invalid user*
+  Masalah yang Perlu Ditangani: Tahun harus diasumsikan; tidak ada kolom *level*; memuat alamat IP
+- Sumber: S2 Zanbil
+  Format Waktu: “22/Jan/2019:03:56:14 +0330”
+  Penanda *Error*: Kode status HTTP
+  Masalah yang Perlu Ditangani: Zona waktu +0330; memuat alamat IP dan *user agent*; sebagian baris tidak sesuai format
+- Sumber: S3 GitHub Status
+  Format Waktu: ISO 8601 dengan zona waktu
+  Penanda *Error*: '*Impact* (none, minor, major, critical) dan status insiden'
+  Masalah yang Perlu Ditangani: JSON bersarang; hanya 50 insiden terbaru per permintaan sehingga pengambilan harian menghasilkan data ganda; sebagian tahapan status terlewat

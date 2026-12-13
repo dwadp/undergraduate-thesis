@@ -1,0 +1,42 @@
+columns:
+- name: 'No'
+  width: 600
+  center: true
+- name: Simbol
+  width: 2300
+- name: Nama
+  width: 1700
+  center: true
+- name: Keterangan
+  width: 3903
+rows:
+- 'No': '1'
+  Simbol:
+    symbol: flowchart-terminal
+  Nama: Terminal
+  Keterangan: Menandai awal (mulai) atau akhir (selesai) proses
+- 'No': '2'
+  Simbol:
+    symbol: flowchart-input-output
+  Nama: '*Input/Output*'
+  Keterangan: Menyatakan data yang masuk ke proses atau keluar dari proses
+- 'No': '3'
+  Simbol:
+    symbol: flowchart-process
+  Nama: Proses
+  Keterangan: Menyatakan satu langkah pengolahan atau tindakan
+- 'No': '4'
+  Simbol:
+    symbol: flowchart-decision
+  Nama: Keputusan
+  Keterangan: Menyatakan percabangan berdasarkan kondisi, misalnya Ya atau Tidak
+- 'No': '5'
+  Simbol:
+    symbol: flowchart-document
+  Nama: Dokumen
+  Keterangan: Menyatakan keluaran berupa dokumen atau laporan
+- 'No': '6'
+  Simbol:
+    symbol: flowchart-flow-line
+  Nama: Garis alir
+  Keterangan: Menunjukkan arah urutan dari satu langkah ke langkah berikutnya

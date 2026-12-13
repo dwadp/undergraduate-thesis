@@ -1,0 +1,58 @@
+columns:
+- name: 'No'
+  width: 450
+  center: true
+- name: Penulis dan Tahun
+  width: 1250
+- name: Masalah
+  width: 1750
+- name: Metode
+  width: 1650
+- name: Hasil
+  width: 1700
+- name: Kekurangan
+  width: 1703
+font_size: 8.5
+rows:
+- 'No': '1'
+  Penulis dan Tahun: Putra & Saptono (2022) [@putra2022penerapan]
+  Masalah: Pemantauan jaringan membutuhkan pengumpulan dan analisis log server serta lalu lintas jaringan secara terpusat.
+  Metode: ELK Stack (Elasticsearch, Logstash, Kibana) pada Ubuntu Server 18.04; metode deskriptif.
+  Hasil: Log dari server terkirim secara *real-time* ke server pusat ELK dengan keberhasilan 100% pada seluruh skenario uji.
+  Kekurangan: Hanya log pada server *on-premise*; tanpa ukuran kualitas data dan tanpa evaluasi pengguna.
+- 'No': '2'
+  Penulis dan Tahun: Rafli dkk. (2024) [@rafli2024analisis]
+  Masalah: Kantor pemerintahan di Kota Padang kesulitan mengolah dan menganalisis file log server.
+  Metode: ELK Stack dalam kontainer Docker dengan fungsi *log collection*, *transformation*, dan *management*.
+  Hasil: Administrator lebih mudah membaca log, mengidentifikasi masalah server, dan menyusun laporan.
+  Kekurangan: Satu lingkungan server dan hanya data log; hasil dinilai kualitatif tanpa ukuran kualitas data.
+- 'No': '3'
+  Penulis dan Tahun: Saputra dkk. (2025) [@saputra2025desain]
+  Masalah: Kondisi perangkat jaringan dan server sulit dipantau secara terpusat.
+  Metode: Prometheus untuk mengumpulkan metrik *time-series* dan Grafana untuk dasbor.
+  Hasil: Metrik kinerja perangkat jaringan dan server tampil terpusat pada dasbor Grafana.
+  Kekurangan: Hanya metrik (tidak mengolah log); infrastruktur *on-premise*; tidak ada pengukuran kualitas data.
+- 'No': '4'
+  Penulis dan Tahun: Kratzke (2022) [@kratzke2022cloudnative]
+  Masalah: Log, metrik, dan *trace* berkembang sebagai silo terpisah sehingga data sulit dikorelasikan.
+  Metode: '*Action research* iteratif; pustaka *structured logging* terpadu untuk Python.'
+  Hasil: Arsitektur *logging* terpadu yang mampu memproses ribuan *event* per menit.
+  Kekurangan: Berfokus pada instrumentasi aplikasi; tidak membahas *data warehouse*, ETL, maupun ukuran kualitas data.
+- 'No': '5'
+  Penulis dan Tahun: Ghani & Kurniawan (2024) [@ghani2024implementasi]
+  Masalah: Data Dapodik tidak memiliki penyimpanan terpusat sehingga analisis data pendidikan tidak efektif.
+  Metode: ETL dengan Dataprep by Trifacta di GCP dan BigQuery sebagai *data warehouse*.
+  Hasil: '*Data warehouse* dengan tabel dimensi terintegrasi yang memudahkan analisis lintas waktu.'
+  Kekurangan: Domain pendidikan, bukan data *error* sistem; Dataprep berbasis antarmuka visual; tanpa ukuran kuantitatif kualitas data.
+- 'No': '6'
+  Penulis dan Tahun: Dinesh & Devi (2024) [@dinesh2024efficient]
+  Masalah: ETL *big data* di *cloud* menghadapi data berdimensi tinggi, perubahan dinamis, dan biaya transformasi.
+  Metode: Optimasi hibrida Grey Wolf Optimizer dan *tabu search* (GWO-TS) pada tahap transformasi.
+  Hasil: Dimensi data berkurang dan ukuran klaster ETL teroptimasi sehingga transformasi lebih efisien.
+  Kekurangan: Berfokus pada algoritma optimasi; data uji bukan data *error* sistem; tanpa dasbor dan evaluasi pengguna.
+- 'No': '7'
+  Penulis dan Tahun: Ramadhanti dkk. (2026) [@ramadhanti2026pengembangan]
+  Masalah: Data peserta Digital Talent Scholarship 2022–2023 berjumlah besar sehingga sulit dievaluasi.
+  Metode: Pengolahan ±21.000 entri data dan pembuatan dasbor interaktif di Google Looker Studio.
+  Hasil: Dasbor menampilkan indikator utama dan efektif untuk visualisasi data berskala besar.
+  Kekurangan: Data statis dari satu sumber; domain pelatihan; kebergunaan dasbor tidak dievaluasi.

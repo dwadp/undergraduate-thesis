@@ -1,0 +1,30 @@
+columns:
+- name: Kode
+  width: 950
+  center: true
+- name: Kebutuhan Fungsional
+  width: 2600
+- name: Penjelasan
+  width: 4953
+rows:
+- Kode: KF-01
+  Kebutuhan Fungsional: Pemuatan file sumber
+  Penjelasan: Sistem memuat file S1 (CSV) dan S2 (teks log) dari Cloud Storage ke *layer raw* BigQuery apa adanya beserta nama file dan nomor barisnya, lalu mencatat jumlah baris yang masuk.
+- Kode: KF-02
+  Kebutuhan Fungsional: Pengambilan data API terjadwal
+  Penjelasan: Sistem mengambil S3 dari API GitHub Status setiap hari, memeriksa validitas JSON-nya, menyimpannya, dan memuatnya ke *layer raw*.
+- Kode: KF-03
+  Kebutuhan Fungsional: Transformasi ke skema terpadu
+  Penjelasan: Dataform memisahkan kolom, mencatat baris yang gagal diurai beserta alasannya, mengonversi waktu ke UTC, menyeragamkan *severity* dan kategori, serta membentuk tabel fakta dan dimensi; tahap ini paling menentukan kualitas hasil ETL [@dinesh2024efficient].
+- Kode: KF-04
+  Kebutuhan Fungsional: Pembersihan dan penyamaran data
+  Penjelasan: Dataform menghapus data ganda berdasarkan record_hash dan menyamarkan alamat IP dengan *hashing* SHA-256.
+- Kode: KF-05
+  Kebutuhan Fungsional: Pemeriksaan kualitas data
+  Penjelasan: Dataform menjalankan *assertions* yang sama pada *layer staging* dan *mart* serta menyimpan jumlah baris yang melanggar setiap aturan.
+- Kode: KF-06
+  Kebutuhan Fungsional: Dasbor *error* terpadu
+  Penjelasan: Looker Studio menampilkan tren *error* per sumber, distribusi kategori, dan rincian entri *error* dengan filter sumber, waktu, *severity*, dan kategori [@ramadhanti2026pengembangan].
+- Kode: KF-07
+  Kebutuhan Fungsional: Dasbor kualitas data
+  Penjelasan: Looker Studio menampilkan jumlah baris yang melanggar setiap aturan kualitas pada *layer staging* dan *mart* serta hasil rekonsiliasi baris.

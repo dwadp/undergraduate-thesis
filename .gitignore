@@ -1,0 +1,19 @@
+# Implementation repository (its own Git repository)
+/pipeline/
+
+# Thesis build output and environments
+/thesis/build/
+/thesis/.venv/
+/thesis/figures/archive-revision-0/
+__pycache__/
+*.pyc
+
+# Local Claude Code settings and skill environments
+.claude/settings.local.json
+.claude/skills/excalidraw-diagram/references/.venv/
+
+# Scraped pages and other local caches
+/.cache/
+
+# macOS
+.DS_Store

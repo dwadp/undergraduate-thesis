@@ -1,0 +1,37 @@
+columns:
+- name: 'No'
+  width: 600
+  center: true
+- name: Simbol
+  width: 2300
+- name: Nama
+  width: 1700
+  center: true
+- name: Keterangan
+  width: 3903
+rows:
+- 'No': '1'
+  Simbol:
+    symbol: use-case-actor
+  Nama: Aktor
+  Keterangan: Pihak di luar sistem yang berinteraksi dengan sistem; dapat berupa orang atau sistem lain
+- 'No': '2'
+  Simbol:
+    symbol: use-case-use-case
+  Nama: '*Use case*'
+  Keterangan: Fungsi atau layanan yang disediakan sistem bagi aktor
+- 'No': '3'
+  Simbol:
+    symbol: use-case-association
+  Nama: Asosiasi
+  Keterangan: Menghubungkan aktor dengan *use case* yang digunakannya
+- 'No': '4'
+  Simbol:
+    symbol: use-case-extend
+  Nama: '*Extend*'
+  Keterangan: '*Use case* tambahan yang dijalankan hanya pada kondisi tertentu; panah mengarah ke *use case* yang diperluas'
+- 'No': '5'
+  Simbol:
+    symbol: use-case-system-boundary
+  Nama: Batas sistem
+  Keterangan: Memisahkan *use case* di dalam sistem dari aktor di luar sistem

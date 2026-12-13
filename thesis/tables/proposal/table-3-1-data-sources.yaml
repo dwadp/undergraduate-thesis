@@ -1,0 +1,28 @@
+columns:
+- name: Sumber
+  width: 1350
+- name: Penyedia dan Lokasi
+  width: 1900
+- name: Format
+  width: 900
+- name: Isi
+  width: 2050
+- name: '*Error* yang Dibaca'
+  width: 2303
+font_size: 8.5
+rows:
+- Sumber: S1 Loghub-2.0 Apache dan OpenSSH [@zhu2023loghub; @jiang2024largescale]
+  Penyedia dan Lokasi: LogPAI (CUHK); Zenodo, DOI 10.5281/zenodo.8275861; wajib merujuk repositori Loghub dan makalahnya
+  Format: CSV terstruktur
+  Isi: Log *error* Apache 51.977 baris dan log OpenSSH 638.946 baris, beserta *level* dan templat *event*
+  '*Error* yang Dibaca': Entri ber-*level* *error* pada Apache; kegagalan autentikasi (*Failed password*, *Invalid user*) pada OpenSSH
+- Sumber: S2 Log akses toko daring Zanbil [@chua2024web]
+  Penyedia dan Lokasi: Kaggle, salinan Harvard Dataverse DOI 10.7910/DVN/3QBYB5; lisensi CC0
+  Format: Teks log (format Nginx *combined*)
+  Isi: File access.log 3,5 GB berisi permintaan HTTP Januari 2019, zona waktu +0330
+  '*Error* yang Dibaca': Respons HTTP 4xx dan 5xx serta baris yang tidak sesuai format
+- Sumber: S3 GitHub Status [@chu2025empirical]
+  Penyedia dan Lokasi: API publik githubstatus.com/api/v2/incidents.json
+  Format: JSON bersarang
+  Isi: Insiden layanan beserta *impact*, status, dan riwayat pembaruan; setiap permintaan memuat 50 insiden terbaru
+  '*Error* yang Dibaca': Insiden dengan *impact* *minor*, *major*, atau *critical*, termasuk tahapan status yang terlewat dan data ganda

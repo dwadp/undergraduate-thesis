@@ -1,0 +1,32 @@
+columns:
+- name: 'No'
+  width: 550
+  center: true
+- name: Risiko Privasi
+  width: 2650
+- name: Tingkat
+  width: 1300
+  center: true
+- name: Mitigasi
+  width: 4003
+rows:
+- 'No': '1'
+  Risiko Privasi: Identitas pengguna uji dapat dikenali dari catatan UAT
+  Tingkat: Rendah
+  Mitigasi: Kode U01 dan U02; tanpa nama atau surel di formulir
+- 'No': '2'
+  Risiko Privasi: Alamat IP pada log OpenSSH dan Zanbil tampil di dasbor
+  Tingkat: Tinggi
+  Mitigasi: '*Hashing* SHA-256 pada *layer staging*; dasbor hanya membaca *layer mart* yang telah disamarkan'
+- 'No': '3'
+  Risiko Privasi: Akses tidak sah ke *dataset* BigQuery atau dasbor
+  Tingkat: Sedang
+  Mitigasi: IAM hak akses minimal; dasbor dibagikan hanya kepada akun pengguna uji
+- 'No': '4'
+  Risiko Privasi: Pelanggaran ketentuan penggunaan data sumber
+  Tingkat: Sedang
+  Mitigasi: Mengikuti lisensi atau ketentuan setiap sumber, mencantumkan rujukan, dan tidak mendistribusikan ulang data mentah
+- 'No': '5'
+  Risiko Privasi: Pengguna uji sungkan menyatakan skenario tidak diterima karena hubungan rekan kerja
+  Tingkat: Sedang
+  Mitigasi: Partisipasi sukarela; hasil yang diharapkan tertulis per skenario; peneliti tidak mendampingi saat pengisian lembar UAT

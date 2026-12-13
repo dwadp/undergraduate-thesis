@@ -1,0 +1,14 @@
+columns:
+- name: Unsur
+  width: 2000
+- name: Keterangan
+  width: 6503
+rows:
+- Unsur: Aktor utama
+  Keterangan: '*Cloud engineer* yang perlu mengetahui *error* apa yang terjadi pada beberapa sistem'
+- Unsur: Sumber data
+  Keterangan: File log *error* server (CSV), file log akses (teks), dan riwayat insiden dari halaman status (JSON)
+- Unsur: Alat bantu
+  Keterangan: Penyunting teks, perintah baris (*grep*), aplikasi *spreadsheet*, dan *browser* untuk membaca JSON
+- Unsur: Keluaran
+  Keterangan: Ringkasan *error* yang disusun manual tanpa ukuran kualitas data

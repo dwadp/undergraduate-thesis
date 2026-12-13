@@ -1,0 +1,31 @@
+columns:
+- name: Kode
+  width: 700
+  center: true
+- name: Kriteria Diterima
+  width: 2600
+- name: Hasil
+  width: 3003
+- name: Rujukan
+  width: 1200
+  center: true
+- name: Keputusan
+  width: 1000
+  center: true
+font_size: 8.5
+rows:
+- Kode: H1
+  Kriteria Diterima: Jumlah baris sumber = baris *raw* = dimuat + ditolak untuk setiap sumber
+  Hasil: «n» dari 4 sumber terlacak
+  Rujukan: Tabel 4.7
+  Keputusan: «Diterima/Ditolak»
+- Kode: H2
+  Kriteria Diterima: Tidak ada baris yang melanggar di *mart*; baris bermasalah berkurang dari *staging*
+  Hasil: «n» dari 4 sumber lolos
+  Rujukan: Tabel 4.9, 4.10
+  Keputusan: «Diterima/Ditolak»
+- Kode: H3
+  Kriteria Diterima: Seluruh kasus uji lulus; seluruh skenario diterima kedua pengguna uji
+  Hasil: «n»/13 lulus; «n»/10 penilaian diterima
+  Rujukan: Tabel 4.6, 4.12
+  Keputusan: «Diterima/Ditolak»

@@ -1,0 +1,43 @@
+columns:
+- name: 'No'
+  width: 550
+  center: true
+- name: Langkah
+  width: 4153
+- name: Penanggung Jawab
+  width: 1900
+- name: Waktu
+  width: 1900
+rows:
+- 'No': '1'
+  Langkah: Mengunduh S1 dan S2, mencatat *checksum* file, dan menyimpannya di Cloud Storage
+  Penanggung Jawab: Peneliti
+  Waktu: Minggu ke-1 Januari 2027
+- 'No': '2'
+  Langkah: Menyusun profil data S1 dan S2 serta contoh respons S3 (Tabel 3.5)
+  Penanggung Jawab: Peneliti
+  Waktu: Minggu ke-2–3 Januari 2027
+- 'No': '3'
+  Langkah: Peninjauan lembar profil data dan kasus uji oleh dosen pembimbing
+  Penanggung Jawab: Peneliti, dosen pembimbing
+  Waktu: Minggu ke-4 Januari 2027
+- 'No': '4'
+  Langkah: Menjalankan pengambilan S3 setiap hari selama dua minggu
+  Penanggung Jawab: Peneliti (otomatis oleh Cloud Scheduler)
+  Waktu: Minggu ke-1–2 Februari 2027
+- 'No': '5'
+  Langkah: Menjalankan *pipeline* dan mencatat load_audit serta quality_result
+  Penanggung Jawab: Peneliti (otomatis oleh Dataform)
+  Waktu: April 2027
+- 'No': '6'
+  Langkah: Menjalankan kasus uji *black-box* dan mencatat hasilnya
+  Penanggung Jawab: Peneliti
+  Waktu: April 2027
+- 'No': '7'
+  Langkah: Meminta persetujuan pengguna uji, menjalankan skenario UAT, dan mengumpulkan lembar UAT
+  Penanggung Jawab: Peneliti, pengguna uji
+  Waktu: Mei 2027
+- 'No': '8'
+  Langkah: Rekapitulasi, anonimisasi, dan analisis hasil
+  Penanggung Jawab: Peneliti
+  Waktu: Mei 2027

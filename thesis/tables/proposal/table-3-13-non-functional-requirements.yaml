@@ -1,0 +1,35 @@
+columns:
+- name: Kode
+  width: 1050
+  center: true
+- name: Aspek
+  width: 1650
+- name: Penjelasan
+  width: 3903
+- name: Target
+  width: 1900
+rows:
+- Kode: KNF-01
+  Aspek: Keberhasilan muat
+  Penjelasan: Setiap baris sumber harus dimuat atau tercatat ditolak beserta alasannya.
+  Target: Jumlah baris sumber = dimuat + ditolak untuk setiap sumber
+- Kode: KNF-02
+  Aspek: Kualitas data
+  Penjelasan: Data pada *layer mart* harus lengkap, valid, unik, dan seragam zona waktunya.
+  Target: Tidak ada baris yang melanggar *assertion* pada *layer mart*
+- Kode: KNF-03
+  Aspek: Privasi dan keamanan
+  Penjelasan: Data pribadi disamarkan dan akses dibatasi sesuai peran.
+  Target: Tidak ada alamat IP asli pada *layer mart*; IAM hak akses minimal
+- Kode: KNF-04
+  Aspek: Penerimaan pengguna
+  Penjelasan: Dasbor dapat digunakan *cloud engineer* untuk menyelesaikan skenario penggunaan tanpa pelatihan khusus.
+  Target: Seluruh skenario UAT diterima kedua pengguna uji
+- Kode: KNF-05
+  Aspek: Biaya
+  Penjelasan: Sistem berjalan dalam kuota gratis atau kredit GCP; tabel dipartisi per tanggal untuk menghemat kueri.
+  Target: Penyimpanan ≤ 10 GB; kueri ≤ 1 TB per bulan
+- Kode: KNF-06
+  Aspek: Keterulangan
+  Penjelasan: Hasil dapat diulang dari data yang sama.
+  Target: Data sumber dibekukan dengan *checksum*; seluruh kode Dataform di Git

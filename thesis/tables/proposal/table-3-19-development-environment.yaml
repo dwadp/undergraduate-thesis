@@ -1,0 +1,16 @@
+columns:
+- name: Komponen
+  width: 2300
+- name: Spesifikasi
+  width: 6203
+rows:
+- Komponen: Perangkat lokal
+  Spesifikasi: Laptop (macOS) untuk akses konsol GCP, CLI, dan penyunting kode
+- Komponen: Platform *cloud*
+  Spesifikasi: Satu *project* GCP, region asia-southeast2 (Jakarta)
+- Komponen: Layanan GCP
+  Spesifikasi: Cloud Storage, BigQuery, Dataform, Cloud Run Job, Cloud Scheduler, Looker Studio, IAM
+- Komponen: Bahasa pemrograman
+  Spesifikasi: SQLX (Dataform) dan Python 3 (pengambil API)
+- Komponen: Alat bantu
+  Spesifikasi: gcloud CLI, bq CLI, Git dan GitHub, penyunting kode, *browser*

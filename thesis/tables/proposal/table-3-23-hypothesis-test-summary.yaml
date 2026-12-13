@@ -1,0 +1,23 @@
+columns:
+- name: Kode
+  width: 700
+  center: true
+- name: Variabel
+  width: 2300
+- name: Teknik Pengujian
+  width: 2800
+- name: Kriteria Diterima
+  width: 2703
+rows:
+- Kode: H1
+  Variabel: Keterlacakan baris
+  Teknik Pengujian: Rekonsiliasi dua tahap (sumber ke *raw*, *raw* ke *staging*) dengan load_audit dan rejected_row
+  Kriteria Diterima: Jumlah baris sumber = baris *raw* = dimuat + ditolak untuk setiap sumber
+- Kode: H2
+  Variabel: Kualitas data
+  Teknik Pengujian: '*Assertions* yang sama pada *staging* dan *mart*'
+  Kriteria Diterima: Tidak ada baris yang melanggar di *mart*; baris bermasalah berkurang dari *staging*
+- Kode: H3
+  Variabel: Fungsi dan penerimaan dasbor
+  Teknik Pengujian: '*Black-box*; UAT berbasis skenario'
+  Kriteria Diterima: Seluruh kasus uji lulus; seluruh skenario diterima

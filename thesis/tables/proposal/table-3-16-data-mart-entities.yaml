@@ -1,0 +1,29 @@
+columns:
+- name: Entitas
+  width: 2000
+- name: Jenis
+  width: 1300
+- name: Keterangan
+  width: 5203
+rows:
+- Entitas: dim_source
+  Jenis: Dimensi
+  Keterangan: Daftar sumber data (S1 Apache, S1 OpenSSH, S2, S3) beserta format, asal, dan lisensinya
+- Entitas: dim_date
+  Jenis: Dimensi
+  Keterangan: Tanggal kejadian untuk analisis tren harian
+- Entitas: dim_severity
+  Jenis: Dimensi
+  Keterangan: Tingkat *severity* yang telah diseragamkan (INFO hingga CRITICAL) beserta peringkatnya
+- Entitas: dim_category
+  Jenis: Dimensi
+  Keterangan: Kategori *error* hasil pemetaan, misalnya 5xx_server atau auth_failure
+- Entitas: fact_error_event
+  Jenis: Fakta
+  Keterangan: 'Satu baris per entri *error*: waktu UTC, komponen, *severity* asli, kode *error*, pesan, *hash* alamat IP, dan record_hash'
+- Entitas: load_audit
+  Jenis: Operasional
+  Keterangan: 'Rekonsiliasi setiap file: jumlah baris sumber, baris yang masuk *raw*, baris yang dimuat ke *staging*, dan baris yang ditolak'
+- Entitas: quality_result
+  Jenis: Operasional
+  Keterangan: Jumlah baris yang diperiksa dan yang melanggar setiap *assertion*, per *layer* dan per sumber

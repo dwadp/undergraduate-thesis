@@ -1,0 +1,55 @@
+columns:
+- name: 'No'
+  width: 850
+  center: true
+- name: Fitur yang Diuji
+  width: 1300
+- name: Skenario
+  width: 1700
+- name: Hasil yang Diharapkan
+  width: 1800
+- name: Hasil Aktual
+  width: 1500
+- name: U01
+  width: 650
+  center: true
+- name: U02
+  width: 703
+  center: true
+font_size: 8
+rows:
+- 'No': UAT-01
+  Fitur yang Diuji: Ringkasan dan tren (UC-01)
+  Skenario: Menuliskan sumber, tanggal, dan jumlah *error* tertinggi
+  Hasil yang Diharapkan: Sama dengan hasil kueri
+  Hasil Aktual: «ISI»
+  U01: «√/×»
+  U02: «√/×»
+- 'No': UAT-02
+  Fitur yang Diuji: Filter (UC-02)
+  Skenario: Filter 5xx pada 22–26 Januari 2019, menuliskan angka kartu
+  Hasil yang Diharapkan: Sama dengan hasil kueri; rincian hanya 5xx
+  Hasil Aktual: «ISI»
+  U01: «√/×»
+  U02: «√/×»
+- 'No': UAT-03
+  Fitur yang Diuji: Rincian *error* (UC-03)
+  Skenario: Membuka rincian titik tertinggi, menuliskan jumlah entri, waktu, dan IP
+  Hasil yang Diharapkan: Jumlah sama dengan kueri; waktu UTC; IP berupa *hash*
+  Hasil Aktual: «ISI»
+  U01: «√/×»
+  U02: «√/×»
+- 'No': UAT-04
+  Fitur yang Diuji: Panel kualitas data (UC-04)
+  Skenario: Menuliskan baris bermasalah setiap aturan pada *staging* dan *mart* untuk satu sumber
+  Hasil yang Diharapkan: Sama dengan quality_result
+  Hasil Aktual: «ISI»
+  U01: «√/×»
+  U02: «√/×»
+- 'No': UAT-05
+  Fitur yang Diuji: Rekonsiliasi baris (KF-07)
+  Skenario: Menuliskan baris sumber, *raw*, dimuat, dan ditolak per sumber
+  Hasil yang Diharapkan: Sama dengan load_audit; dimuat + ditolak = *raw*
+  Hasil Aktual: «ISI»
+  U01: «√/×»
+  U02: «√/×»
